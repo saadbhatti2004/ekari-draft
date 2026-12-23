@@ -1,0 +1,133 @@
+/* About (WEB-03): two people, in their real photographs, with the same structure and the same weight. */
+
+/* photographs: graded to the palette at rest, in full colour when you look. The face itself is never altered. */
+.ab-ph{position:relative;display:block;overflow:hidden;background:var(--ultra);aspect-ratio:4/5}
+.ab-ph img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);mix-blend-mode:luminosity;transition:filter var(--t-slow) var(--ease-out),transform var(--t-settle) var(--ease-out)}
+.ab-ph::after{content:"";position:absolute;inset:0;background:var(--ultra);mix-blend-mode:screen;opacity:.55;transition:opacity var(--t-slow) var(--ease-out);pointer-events:none}
+.ab-ph.is-seen img,.ab-card:hover .ab-ph img,.ab-card:focus-visible .ab-ph img,.ab-ph--big:hover img,html:not(.js) .ab-ph img{filter:none;mix-blend-mode:normal}
+.ab-ph.is-seen::after,.ab-card:hover .ab-ph::after,.ab-card:focus-visible .ab-ph::after,.ab-ph--big:hover::after,html:not(.js) .ab-ph::after{opacity:0}
+.ab-card:hover .ab-ph img{transform:scale(1.03)}
+
+/* 1. Opening: the claim and both people at once */
+.ab-open{padding-bottom:clamp(48px,7vw,104px)}
+.ab-open__in{display:grid;gap:var(--s6)}
+.ab-open__say{display:grid;gap:var(--s4);justify-items:start;align-content:end}
+.ab-open__h{max-width:8.6em}
+.ab-open__p{max-width:26em;color:var(--muted)}
+.ab-duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,28px);align-items:start}
+.ab-card{display:grid;gap:var(--s3);text-decoration:none}
+.ab-card__txt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 var(--s3);align-items:baseline}
+.ab-card__n{grid-row:1/3;font:500 var(--fs-label)/1.8 var(--mono);letter-spacing:.08em;color:var(--ultra)}
+.ab-card__name{font-size:clamp(1.0625rem,.9rem + .9vw,1.625rem);font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.ab-card__role{font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ab-card:hover .ab-card__name,.ab-card:focus-visible .ab-card__name{color:var(--ultra)}
+@media (min-width:1000px){
+  .ab-open__in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,4vw,80px);align-items:end}
+  .ab-open__h{font-size:clamp(3rem,4.6vw,5rem)}
+  .ab-duo__one:nth-child(2){margin-top:clamp(40px,7vw,112px)}
+}
+
+/* 2. One chapter per founder. Same parts, mirrored. */
+.ab-ch{padding-block:clamp(64px,9vw,144px);scroll-margin-top:0}
+.ab-ch__in{display:grid;gap:var(--s6)}
+.ab-ch__fig{display:grid;gap:var(--s3);align-content:start;min-width:0}
+.ab-ph--big{max-height:86svh;width:100%}
+.ab-ch__cap{color:var(--muted)}
+.ab-ch__txt{display:grid;gap:var(--s4);justify-items:start;align-content:start;min-width:0}
+.ab-ch__name{margin-top:var(--s1)}
+.ab-ch__line{font-size:var(--fs-h2);line-height:1.1;letter-spacing:-.03em;font-weight:500;color:var(--ultra);max-width:13em;text-wrap:balance}
+.ab-ch__bio{display:grid;gap:.9em;max-width:33em;font-size:var(--fs-lead);line-height:1.45;color:var(--slate);margin-top:var(--s2)}
+.ab-ch__bio p{margin:0}
+.ab-ch__more{display:grid;gap:clamp(28px,4vw,56px);margin-top:clamp(48px,7vw,104px)}
+.ab-ch__after{max-width:38em;font-size:var(--fs-lead);line-height:1.45;color:var(--slate)}
+@media (min-width:1000px){
+  .ab-ch__in{grid-template-columns:repeat(12,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);align-items:start}
+  .ab-ch--a .ab-ch__fig{grid-column:1/6}.ab-ch--a .ab-ch__txt{grid-column:7/13}
+  .ab-ch--b .ab-ch__fig{grid-column:8/13;grid-row:1}.ab-ch--b .ab-ch__txt{grid-column:1/7;grid-row:1}
+  .ab-ch__txt{padding-top:clamp(24px,5vw,88px)}
+  .ab-ch__name{font-size:clamp(3.5rem,6.2vw,6.75rem)}
+}
+
+/* the signature: the one thing each of them would say first */
+.ab-sig{display:grid;gap:var(--s3);align-items:end;margin:0}
+.ab-sig__big{font-size:clamp(2.75rem,1rem + 8.4vw,9rem);line-height:.92;letter-spacing:-.055em;font-weight:500;text-wrap:balance}
+.ab-sig__q{color:var(--ultra)}
+.ab-sig__cap{font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);max-width:26em}
+@media (min-width:1000px){.ab-sig{grid-template-columns:minmax(0,1fr) auto;gap:var(--s6)}.ab-sig__cap{max-width:20em;padding-bottom:1em}}
+
+/* facts, in hairline cells */
+.ab-facts{margin:0;--line:var(--rule)}
+.on-mist .ab-facts{--line:#D5D8E6}
+.ab-facts>li{display:grid;gap:var(--s2);align-content:start}
+.ab-facts__k{font-size:var(--fs-h2);line-height:1.02;letter-spacing:-.04em;font-weight:600}
+.ab-facts--4 .ab-facts__k{font-size:clamp(2rem,1.2rem + 2.6vw,3.5rem);color:var(--ultra);font-weight:500}
+.ab-facts__t{color:var(--slate);max-width:24em}
+.ab-sys__n{font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ultra)}
+.ab-sys__f{display:grid;gap:0;margin-top:var(--s3);border-top:1px solid var(--line)}
+.ab-sys__f li{position:relative;padding:10px 0 10px 20px;border-bottom:1px solid var(--line);font-size:.9375rem;line-height:1.4}
+.ab-sys__f li::before{content:"";position:absolute;left:0;top:1.05em;width:6px;height:6px;background:var(--ultra)}
+.ab-sys__f li:last-child{border-bottom:0}
+@media (min-width:760px){.ab-facts--4{grid-template-columns:1fr 1fr}.ab-facts--3{grid-template-columns:1fr}}
+@media (min-width:1000px){.ab-facts--4{grid-template-columns:repeat(4,minmax(0,1fr))}.ab-facts--3{grid-template-columns:repeat(3,minmax(0,1fr))}.ab-facts>li{padding:clamp(20px,2.2vw,36px)}.ab-sys__n{min-height:3em}}
+
+/* 3. Who does what: one timeline, two lanes */
+.ab-who__head{display:grid;gap:var(--s4);justify-items:start;margin-bottom:clamp(32px,5vw,72px)}
+.ab-who__h{max-width:14em}
+.ab-lanes{border-bottom:2px solid var(--carbon)}
+.ab-lanes__who{display:none}
+.ab-lanes__stages{margin:0}
+.ab-stage{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s5)}
+.ab-stage__h{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;background:var(--ultra);color:var(--white);font-size:1.125rem;line-height:1.2;font-weight:600;letter-spacing:-.02em}
+.ab-stage__h i{display:inline-grid;place-items:center;flex:none;width:1.5rem;height:1.5rem;background:var(--white);color:var(--ultra);font:600 .8125rem/1 var(--mono);font-style:normal}
+.ab-cell{margin:0;padding:14px 0 24px;font-size:.9375rem;line-height:1.45;color:var(--slate)}
+.ab-cell__who{display:block;margin-bottom:6px;font:500 var(--fs-label)/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ultra)}
+.ab-cell--both{grid-column:1/-1;max-width:30em}
+@media (min-width:1000px){
+  @supports (grid-template-rows:subgrid){
+    .ab-lanes{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(5,minmax(0,1.7fr));grid-template-rows:auto 1fr 1fr}
+    .ab-lanes__who{display:grid;grid-column:1;grid-row:1/4;grid-template-rows:subgrid}
+    .ab-lanes__who p{display:grid;gap:6px;align-content:start;margin:0;padding:var(--s5) var(--s4) var(--s6) 0}
+    .ab-lanes__who p+p{border-top:1px solid var(--rule)}
+    .ab-lanes__who b{font-size:var(--fs-h3);line-height:1.1;letter-spacing:-.03em;font-weight:600}
+    .ab-lanes__who p span{font:500 var(--fs-label)/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ultra)}
+    .ab-lanes__stages{grid-column:2/7;grid-row:1/4;display:grid;grid-template-columns:subgrid;grid-template-rows:subgrid}
+    .ab-stage{grid-row:1/4;grid-template-columns:none;grid-template-rows:subgrid;column-gap:0}
+    .ab-stage__h{grid-column:auto;min-height:60px;padding:10px 16px;font-size:clamp(1rem,.7rem + .45vw,1.1875rem)}
+    .ab-stage+.ab-stage .ab-stage__h{box-shadow:inset 1px 0 0 rgba(255,255,255,.35)}
+    .ab-cell{padding:var(--s5) var(--s4) var(--s6);border-left:1px solid var(--rule);font-size:1rem;line-height:1.5}
+    .ab-cell+.ab-cell{border-top:1px solid var(--rule)}
+    .ab-cell:not(.ab-cell--both) .ab-cell__who{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .ab-cell--both{grid-column:auto;grid-row:2/4;max-width:none;background:var(--ice);border-left:0;align-self:stretch}
+  }
+}
+
+/* 4. How we work: three statements, each readable alone */
+.ab-how{padding-block:clamp(56px,8vw,120px) clamp(72px,10vw,152px)}
+.ab-how__h{margin-bottom:clamp(40px,6vw,88px)}
+.ab-how__list{display:grid;margin:0;border-top:1px solid var(--line)}
+.ab-how__item{display:grid;gap:var(--s3);padding-block:clamp(28px,4vw,56px);border-bottom:1px solid var(--line)}
+.ab-how__n{font:500 var(--fs-label)/1 var(--mono);letter-spacing:.08em;color:var(--ultra-light)}
+.ab-how__s{max-width:11em;transition:color var(--t-base) var(--ease-out)}
+.ab-how__p{color:var(--muted);font-size:var(--fs-lead);line-height:1.42;max-width:26em}
+.ab-how--led .ab-how__s{color:#8D90A0}
+.ab-how--led .ab-how__s .stop{background:#8D90A0;transition:background-color var(--t-base) var(--ease-out)}
+.ab-how--led .is-on .ab-how__s{color:var(--white)}
+.ab-how--led .is-on .ab-how__s .stop{background:var(--ultra-light)}
+@media (min-width:1000px){
+  .ab-how__item{grid-template-columns:64px minmax(0,7fr) minmax(0,4fr);gap:clamp(16px,3vw,48px);align-items:end}
+  .ab-how__n{align-self:start;padding-top:1.4em}
+  .ab-how__s{font-size:clamp(2.75rem,4.6vw,4.75rem)}
+  .ab-how__p{padding-bottom:.5em}
+}
+
+/* 5. Ending: a window onto the world. Two bodies on the horizon, the words on the quiet side. */
+.ab-end{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden}
+.ab-end__say{position:relative;z-index:2;display:grid;gap:var(--s4);justify-items:start;padding:var(--s8) var(--gutter) clamp(40px,7vh,88px)}
+.ab-end__h{max-width:7.5em}
+.ab-end__p{max-width:26em;color:var(--white)}
+.ab-end .btn-row{margin-top:var(--s2)}
+@media (min-width:900px){.ab-end__say{max-width:min(54vw,900px)}.ab-end__h{font-size:clamp(3.25rem,5vw,5.25rem)}}
+/* narrow screens: the words ride on their own solid block, so they stay readable as the block slides up over the artwork */
+@media (max-width:899px){.ab-end__say{background:var(--ultra);padding-top:var(--s6)}}
+.no-world .ab-end,html:not(.js) .ab-end{min-height:0}
+.no-world .ab-end__say,html:not(.js) .ab-end__say{padding-top:var(--s9)}

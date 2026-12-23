@@ -1,0 +1,155 @@
+/* AI applications and features (WEB-02 v2): the capability panel and its bench.
+   The bench is one object with three prepared examples. Each shows the same three parts:
+   It uses (the information), It produces (the output), A person (who decides).
+   Base layout shows all three examples stacked (scripts off). With scripts they become three tabs. */
+
+/* kinds of AI work we can build */
+.wai-can{margin-bottom:clamp(28px,4vw,48px)}
+.wai-can__h{font:500 var(--fs-label)/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:var(--s3)}
+.wai-can__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border-top:2px solid var(--fg)}
+.wai-can__list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px var(--s3);align-items:baseline;padding:14px var(--s4) 14px 0;border-bottom:1px solid var(--line)}
+.wai-can__list b{font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.wai-can__list span{grid-column:1;color:var(--muted);font-size:var(--fs-small);line-height:1.4}
+.wai-can__list em{grid-column:2;grid-row:1;font:500 var(--fs-label)/1.5 var(--mono);font-style:normal;letter-spacing:.04em;color:var(--ultra);white-space:nowrap}
+
+.bench{container:bench/inline-size}
+.bench-ill{margin:0 0 var(--s3)}
+.bench__obj{background:var(--white);color:var(--carbon);box-shadow:0 0 0 1px var(--haze),0 40px 80px -56px rgba(20,28,150,.55)}
+
+/* example switch */
+.bench__tabs{display:none}
+.js .bench__tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--haze)}
+.bench__tabs button{display:flex;align-items:center;justify-content:center;gap:.3em;min-height:60px;padding:8px 10px;background:var(--white);border:0;border-right:1px solid var(--haze);color:var(--slate);font:400 1rem/1.2 var(--sans);letter-spacing:-.01em;cursor:pointer;transition:background-color var(--t-base) var(--ease-out),color var(--t-base) var(--ease-out)}
+.bench__tabs button:last-child{border-right:0}
+.bench__tabs button b{font-weight:600;color:var(--carbon);transition:color var(--t-base) var(--ease-out)}
+.bench__tabs button::before{content:"";width:8px;height:8px;margin-right:.45em;background:var(--haze);flex:none;transition:background-color var(--t-base) var(--ease-out)}
+.bench__tabs button:hover{background:var(--mist)}
+.bench__tabs button[aria-selected="true"]{background:var(--ultra);color:var(--white)}
+.bench__tabs button[aria-selected="true"] b{color:var(--white)}
+.bench__tabs button[aria-selected="true"]::before{background:var(--white)}
+.bench__tabs button:focus-visible{outline:2px solid var(--carbon);outline-offset:-4px}
+@media (max-width:560px){.bench__tabs button span{display:none}.bench__tabs button{font-size:.9375rem}}
+
+/* one example: what it uses, the field it passes through, what it produces, and the person's decision underneath */
+.bench-task{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--haze)}
+.bench-task:first-of-type{border-top:0}
+.js .bench-task{border-top:0}
+.bench-task[hidden]{display:none}
+.bench-task__h{font-size:var(--fs-h3);line-height:1.15;letter-spacing:-.025em;font-weight:600;padding:clamp(20px,3vw,32px) clamp(20px,3vw,32px) 0}
+.js .bench-task__h{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bench-in,.bench-out{display:grid;gap:var(--s4);align-content:start;min-width:0;padding:clamp(20px,3vw,32px)}
+.bench-field{position:relative;height:56px;background:var(--ultra);overflow:hidden}
+.bench-field canvas{position:absolute;inset:0}
+/* side by side when the bench itself is wide enough, whatever the screen: it sits beside a rail on wide screens */
+@container bench (min-width:760px){
+  .bench-task{grid-template-columns:minmax(0,5fr) clamp(48px,8cqw,84px) minmax(0,6fr)}
+  .bench-task__h,.bench-sam{grid-column:1/-1}
+  .bench-field{height:auto;min-height:420px}
+}
+
+/* the three part names, the same on every example */
+.bench-part{display:grid;gap:4px;margin:0;font-size:var(--fs-small);line-height:1.4;color:var(--slate)}
+.bench-part b{display:flex;align-items:center;gap:9px;font:500 var(--fs-label)/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ultra)}
+.bench-part b::before{content:"";width:8px;height:8px;background:currentColor;flex:none}
+.bench-part label{cursor:text}
+.bench-try{display:none;margin:0;font-size:var(--fs-small);color:var(--carbon)}
+.js .bench-try{display:block}
+.bench-try b{display:inline-block;margin-right:8px;padding:1px 7px;background:var(--carbon);color:var(--white);font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+
+/* what it uses */
+.bench-msg{display:grid;gap:var(--s3);padding:var(--s4) var(--s5);background:var(--mist);font-size:var(--fs-body);line-height:1.45}
+.bench-msg__from{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s3);font-size:var(--fs-small);color:var(--slate)}
+.bench-msg__from b{font-size:var(--fs-body);font-weight:600;color:var(--carbon)}
+.bench-msg p{margin:0}
+.bench-doc{display:grid;gap:var(--s2);padding:var(--s4) var(--s5);background:var(--white);box-shadow:0 0 0 1px var(--rule),6px 6px 0 var(--mist);font-size:var(--fs-small)}
+.bench-doc p{margin:0}
+.bench-doc__co{font-size:var(--fs-lead);font-weight:600;letter-spacing:-.02em}
+.bench-doc__meta{display:flex;justify-content:space-between;gap:var(--s3);font:400 var(--fs-small)/1.5 var(--mono);color:var(--slate)}
+.bench-doc__t{width:100%;border-collapse:collapse;margin-top:var(--s1)}
+.bench-doc__t th,.bench-doc__t td{padding:8px 4px;border-top:1px solid var(--rule);text-align:left;font-weight:400;vertical-align:baseline}
+.bench-doc__t td{text-align:right;font-family:var(--mono);white-space:nowrap}
+.bench-doc__sum th,.bench-doc__sum td{border-top:2px solid var(--carbon);font-weight:600}
+.bench-doc [data-src]{transition:background-color var(--t-quick) var(--ease-out),box-shadow var(--t-quick) var(--ease-out)}
+.bench-doc span[data-src]{padding:1px 4px;margin:-1px -4px}
+.bench-doc [data-src].is-hot{background:var(--ice);box-shadow:inset 0 -2px 0 var(--ultra)}
+.bench-doc tr[data-src].is-hot th,.bench-doc tr[data-src].is-hot td{background:var(--ice);box-shadow:inset 0 -2px 0 var(--ultra)}
+
+/* a record from the business's own system: the order, the price list, the calendar, the week's rows */
+.bench-rec{width:100%;border-collapse:collapse;font-size:var(--fs-small);line-height:1.35}
+.bench-rec caption{padding-bottom:6px;text-align:left;font:500 var(--fs-label)/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--slate)}
+.bench-rec th,.bench-rec td{padding:8px 6px;border-top:1px solid var(--rule);text-align:left;font-weight:400;vertical-align:baseline;transition:background-color var(--t-quick) var(--ease-out)}
+.bench-rec tbody tr:last-child th,.bench-rec tbody tr:last-child td{border-bottom:1px solid var(--rule)}
+.bench-rec td:last-child{text-align:right;font-family:var(--mono);white-space:nowrap}
+.bench-rec thead th{border-top:0;padding-block:0 4px;font-size:var(--fs-label);color:var(--slate)}
+.bench-rec thead th:last-child{text-align:right}
+.bench-rec tbody th{font-weight:500}
+.bench-rec--days th,.bench-rec--days td{text-align:center!important;font-family:var(--mono)}
+.bench-rec--days td:last-child,.bench-rec--days th:last-child{font-weight:600;color:var(--carbon)}
+.bench-rec--rows tbody th{font-family:var(--mono);font-weight:400;white-space:nowrap}
+.bench-rec tr.is-flag th,.bench-rec tr.is-flag td{background:var(--ice)}
+.bench-rec tr.is-flag th{box-shadow:inset 3px 0 0 var(--ultra)}
+.bench-rec tr.is-hot th,.bench-rec tr.is-hot td,.bench-rec.is-hot td{background:var(--haze)}
+.bench-rec tr.is-bad th,.bench-rec tr.is-bad td{background:#FDF1EF;color:var(--error)}
+.bench-rec tr.is-bad th{box-shadow:inset 3px 0 0 var(--error)}
+.bench-rec em{display:block;font-style:normal;font-size:var(--fs-label);font-weight:600;color:var(--ultra-deep)}
+.bench-rec em[hidden]{display:none}
+.bench-ref{display:inline-grid;place-items:center;width:18px;height:18px;margin-left:4px;background:var(--ultra);color:var(--white);font:500 .75rem/1 var(--mono);letter-spacing:0;vertical-align:1px}
+
+/* what it produces: each piece settles into place once */
+[data-bench-line]{transition:opacity var(--t-base) var(--ease-out),transform var(--t-base) var(--ease-out)}
+.bench-task.is-wait [data-bench-line]:not(.is-in){opacity:0;transform:translateY(8px)}
+.js .bench-reply{overflow:hidden}
+.bench-reply{display:block;width:100%;min-height:9em;padding:var(--s4) var(--s5);background:var(--mist);border:0;border-left:3px solid var(--ultra);border-radius:0;color:var(--carbon);font:400 var(--fs-body)/1.5 var(--sans);resize:none}
+.bench-reply:focus-visible{outline:2px solid var(--ultra);outline-offset:2px}
+.bench-form{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3) var(--s4)}
+.bench-f{grid-column:1/-1;display:grid;gap:4px;align-content:start;min-width:0}
+.bench-f--h{grid-column:auto}
+.bench-f label{font-size:var(--fs-label);color:var(--slate);line-height:1.3}
+.bench-f input{width:100%;min-height:44px;padding:8px 12px;background:var(--mist);border:0;border-left:3px solid var(--ultra);border-radius:0;font:400 var(--fs-body)/1.3 var(--sans);color:var(--carbon)}
+.bench-f input:focus-visible{outline:2px solid var(--ultra);outline-offset:2px}
+.bench-f--big input{font-size:var(--fs-h3);font-weight:600;letter-spacing:-.02em;min-height:52px}
+.bench-f.is-bad input{border-left-color:var(--error);background:#FDF1EF}
+.bench-f.is-changed label::after{content:" · changed";color:var(--carbon);font-weight:600}
+/* the outcome of each check: a shape and words, never colour alone */
+.bench-f__msg,.bench-check{display:grid;grid-template-columns:10px minmax(0,1fr);gap:8px;align-items:start;margin:0;font-size:var(--fs-label);line-height:1.4;color:var(--slate)}
+.bench-f__msg::before,.bench-check::before{content:"";width:8px;height:8px;margin-top:.33em;background:var(--ultra)}
+.bench-f__msg.is-note::before{background:none;box-shadow:inset 0 0 0 1.5px var(--slate)}
+.bench-f__msg.is-wait::before,.bench-check.is-wait::before{background:none;box-shadow:inset 0 0 0 1.5px var(--ultra)}
+.bench-f__msg.is-bad,.bench-f__msg.is-invalid,.bench-check.is-bad{color:var(--error);font-weight:500}
+.bench-f__msg.is-bad::before,.bench-f__msg.is-invalid::before,.bench-check.is-bad::before{background:var(--error);transform:rotate(45deg)}
+.bench-check{font-size:var(--fs-small);padding:10px 12px;background:var(--ice);color:var(--carbon);font-weight:500}
+.bench-check.is-bad{background:#FDF1EF}
+.bench-check.is-warn{background:var(--mist);box-shadow:inset 3px 0 0 var(--carbon)}
+.bench-check.is-warn::before{background:var(--carbon);transform:rotate(45deg)}
+@media (max-width:340px){.bench-form{grid-template-columns:1fr}}
+@media (max-width:420px){.bench-rec{font-size:.8125rem}.bench-rec th,.bench-rec td{padding-inline:4px}.bench-rec--rows tbody th{white-space:normal}.bench-in,.bench-out{padding-inline:16px}.bench-sam{padding-inline:16px}}
+
+.bench-sum{display:grid;gap:var(--s3);counter-reset:b}
+.bench-sum li{display:grid;grid-template-columns:30px minmax(0,1fr);padding:var(--s4) var(--s5) var(--s4) var(--s4);background:var(--mist);font-size:var(--fs-body);line-height:1.45;counter-increment:b;transition:background-color var(--t-quick) var(--ease-out)}
+.bench-sum li::before{content:counter(b);display:grid;place-items:center;width:18px;height:18px;margin-top:.2em;background:var(--ultra);color:var(--white);font:500 .75rem/1 var(--mono)}
+.bench-sum__flag{background:var(--ice)!important;box-shadow:inset 3px 0 0 var(--ultra)}
+.bench-sum li.is-hot{background:var(--haze)!important}
+.bench-sum li b{display:block;font:500 var(--fs-label)/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ultra-deep)}
+.bench-sum li.is-decided{background:var(--mist)!important;box-shadow:inset 3px 0 0 var(--carbon)}
+.bench-sum li.is-decided b{color:var(--carbon)}
+
+/* the person's decision: the one place on the bench where something actually happens */
+.bench-sam{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);align-items:center;justify-content:space-between;padding:var(--s4) clamp(20px,3vw,32px) var(--s5);background:var(--carbon);color:var(--white);transition:background-color var(--t-base) var(--ease-out)}
+.bench-part--sam{flex:1 0 100%;color:#B9BED4}
+.bench-part--sam b{color:var(--ultra-light)}
+.bench-sam__s{flex:1 1 20em;margin:0;max-width:36em;color:#B9BED4}
+.bench-sam__s b{color:var(--white);font-weight:600}
+.bench-sam__a{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bench-sam__a[hidden],.bench-sam .btn[hidden]{display:none}
+.bench-sam .btn:hover{background:var(--white);color:var(--carbon)}
+.bench-sam .btn--line{color:var(--white)}
+.bench-sam .btn--line:hover{background:var(--white);color:var(--carbon)}
+.bench-sam .btn[aria-disabled="true"]{opacity:.45;cursor:default}
+.bench-sam .btn[aria-disabled="true"]:hover{background:var(--ultra);color:var(--white)}
+.bench-sam .btn--line[aria-disabled="true"]:hover{background:transparent;color:var(--white)}
+.bench-sam .btn[aria-disabled="true"]::after{transform:none}
+.bench-again{min-height:44px;padding:0 4px;background:none;border:0;color:var(--white);font:500 var(--fs-label)/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:underline;text-underline-offset:.3em;cursor:pointer}
+.bench-again:hover{color:var(--ultra-light)}
+.bench-task.is-done .bench-sam{background:var(--ultra-deep)}
+.bench-task.is-done .bench-sam__s,.bench-task.is-done .bench-part--sam{color:var(--white)}
+.bench-task.is-done .bench-part--sam b{color:var(--white)}

@@ -1,0 +1,73 @@
+/* Plain pages (WEB-03): Privacy and the missing page. Proportionate to their purpose. */
+
+/* Privacy: a calm reading page. The title holds still beside the text on wide screens. */
+.pv{padding-bottom:var(--sec);overflow:visible}
+.pv__grid{display:grid;gap:clamp(32px,6vw,64px)}
+.pv__head{display:grid;gap:var(--s6);align-content:start;min-width:0}
+.pv__head{justify-items:start}
+.pv__head h1{max-width:9em}
+.pv__head .t-quiet{display:block}
+.pv-draft{display:grid;grid-template-columns:56px minmax(0,1fr);gap:var(--s4);align-items:start;max-width:30em;padding:var(--s4);background:var(--carbon);color:var(--white);font-size:var(--fs-small);line-height:1.55}
+.pv-draft p{margin:0}
+.pv-draft__art{position:relative;display:block;width:56px;height:56px;background:var(--carbon-2);overflow:hidden}
+.pv-draft__art canvas{position:absolute;inset:0}
+.pv__doc{display:grid;gap:clamp(40px,6vw,72px);max-width:36em;font-size:1.125rem;line-height:1.7;min-width:0}
+.pv__doc section{display:grid;gap:var(--s4)}
+.pv__doc h2{padding-top:var(--s4);border-top:2px solid var(--fg);font-weight:600}
+.pv__doc p{margin:0;text-wrap:pretty}
+/* what is true today: one fact to a row, the claim first */
+.pv-facts{display:grid;margin:var(--s2) 0 0}
+.pv-facts li{position:relative;padding:var(--s4) 0 var(--s4) 26px;border-top:1px solid var(--line);font-size:var(--fs-body);line-height:1.6;color:var(--muted);text-wrap:pretty}
+.pv-facts li:last-child{border-bottom:1px solid var(--line)}
+.pv-facts li::before{content:"";position:absolute;left:0;top:calc(var(--s4) + .5em);width:9px;height:9px;background:var(--ultra)}
+.pv-facts strong{display:block;margin-bottom:2px;font-size:1.125rem;font-weight:600;letter-spacing:-.005em;line-height:1.35;color:var(--fg)}
+.pv-open{display:grid;margin:var(--s2) 0 0}
+.pv-open>div{display:grid;gap:4px;padding:var(--s4) 0;border-top:1px solid var(--line)}
+.pv-open>div:last-child{border-bottom:1px solid var(--line)}
+.pv-open dt{font-weight:600;letter-spacing:-.005em;line-height:1.35}
+.pv-open dd{margin:0;color:var(--muted);font-size:var(--fs-body);line-height:1.6}
+.pv-tbc{display:inline-block;margin-left:4px;padding:1px 7px;border:1px solid #767B93;font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--slate);white-space:nowrap;vertical-align:.1em}
+.pv__end{display:flex;flex-wrap:wrap;gap:0 var(--s6);margin-top:var(--s2)!important}
+@media (min-width:1000px){
+  .pv__grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,7vw,120px);align-items:start}
+  .pv__head{position:sticky;top:calc(var(--nav-h) + var(--nav-top) + 40px)}
+}
+
+/* Missing page (WEB-03): the whole page is one field of noise with a point hidden in it.
+   The words and the ways back sit on their own white panel, in plain sight from the start. */
+.nf{position:relative;overflow:hidden;background:var(--white)}
+.nf__field{position:absolute;inset:0;cursor:crosshair}
+.nf__field canvas{position:absolute;inset:0}
+html:not(.js) .nf__field{display:none}
+.nf__in{position:relative;z-index:1;display:grid;gap:var(--s5);padding-top:calc(var(--nav-h) + var(--nav-top) + 20px);padding-bottom:var(--s5);padding-inline:12px;pointer-events:none}
+.nf__panel{pointer-events:auto;display:grid;gap:var(--s5);background:var(--white);padding:clamp(18px,3.4vw,44px);box-shadow:0 0 0 1px var(--carbon)}
+.nf__say{display:grid;gap:var(--s3);min-width:0}
+/* the plain cue, before the concept: nobody has to decode the headline to know what happened */
+.nf__plain{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0;font-size:var(--fs-lead);line-height:1.3}
+.nf__plain strong{font-weight:600;letter-spacing:-.01em}
+.nf__plain .sq{width:9px;height:9px}
+.nf__code{padding:2px 8px;border:1px solid #767B93;font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.nf__h{max-width:8.2em;font-size:clamp(2.5rem,1.2rem + 5.4vw,5rem)}
+.nf__h2{display:block;margin-top:.22em;font-size:.5em;line-height:1.08;letter-spacing:-.035em}
+.nf__lede{max-width:27em;color:var(--muted)}
+.nf__routes{border-top:2px solid var(--fg)}
+.nf__routes a{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;align-items:center;min-height:54px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:var(--fs-h3);font-weight:500;letter-spacing:-.025em;line-height:1.15;transition:color var(--t-quick) var(--ease-out),background-color var(--t-base) var(--ease-out),padding var(--t-base) var(--ease-out)}
+.nf__n{font:500 var(--fs-label)/1 var(--mono);letter-spacing:.08em;color:var(--ultra)}
+.nf__routes a::after{content:"";flex:none;width:9px;height:9px;background:var(--ultra);transition:transform var(--t-slow) var(--ease-out),background-color var(--t-base) var(--ease-out)}
+.nf__routes a:hover{color:var(--ultra)}
+.nf__routes a:hover::after{transform:translateX(-8px)}
+/* found the point: the way home is lit */
+.nf__routes a.is-lit{background:var(--ultra);color:var(--white);padding-inline:var(--s4)}
+.nf__routes a.is-lit .nf__n{color:var(--white)}
+.nf__routes a.is-lit::after{background:var(--white)}
+.nf__routes a.is-lit:focus-visible{outline-offset:3px}
+/* the hint sits on its own white chip so it is readable over the field. On narrow screens it closes the open band where the point hides. */
+.nf__cap{pointer-events:auto;justify-self:start;align-self:end;margin-top:clamp(300px,46svh,420px);padding:8px 10px;background:var(--white);box-shadow:0 0 0 1px var(--carbon);font:500 var(--fs-label)/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--carbon);max-width:30em}
+.nf__cap[hidden]{display:none}
+html:not(.js) .nf__in{padding-bottom:var(--s8)}
+@media (min-width:960px){
+  .nf{min-height:max(100svh,760px);display:grid}
+  .nf__in{padding-inline:var(--gutter);padding-top:calc(var(--clear) + 4px);padding-bottom:clamp(28px,5vh,56px);grid-template-columns:minmax(0,35em) minmax(0,1fr);align-items:center}
+  .nf__panel{gap:var(--s6)}
+  .nf__cap{margin-top:0;justify-self:end}
+}

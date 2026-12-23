@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What we build | EKARI.AI</title>
+<meta name="description" content="Marketing, websites, customer management, workflows and integrations, company-wide systems, custom software and AI. See a working example of each.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/touch-icon.png">
+<link rel="preload" href="../assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/ill.css">
+<link rel="stylesheet" href="../css/what-we-build.css">
+<link rel="stylesheet" href="../css/wb-win.css">
+<link rel="stylesheet" href="../css/wb-sites.css">
+<link rel="stylesheet" href="../css/wb-run.css">
+<link rel="stylesheet" href="../css/wb-build.css">
+<link rel="stylesheet" href="../css/ai-bench.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EKARI.AI">
+<meta property="og:title" content="What we build | EKARI.AI">
+<meta property="og:description" content="Marketing, websites, customer management, workflows and integrations, company-wide systems, custom software and AI. See a working example of each.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex, nofollow">
+<script>(function(d){d.classList.add('js');try{var m=!matchMedia('(prefers-reduced-motion: reduce)').matches,q=location.search,g=false;if(m){d.classList.add('motion');try{if(sessionStorage.getItem('ek-wipe'))d.classList.add('is-arriving');else if((!sessionStorage.getItem('ek-gate')&&!navigator.webdriver&&!/[?&]gate=0/.test(q))||/[?&]gate=1/.test(q))g=true}catch(e){}if(g)d.classList.add('is-gated');else setTimeout(function(){d.classList.add('reveal-all')},3500)}}catch(e){}})(document.documentElement)</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="gate" data-gate hidden role="dialog" aria-modal="true" aria-labelledby="gate-t">
+  <div class="gate__in">
+    <span class="gate__logo"><svg class="logo logo--primary" viewBox="0 0 7115.85 710" role="img" aria-label="EKARI.AI" focusable="false"><path fill="currentColor" d="M0 0h710v163.85h-710zM0 546.15h710v163.85h-710zM1864 710L1420 710L1420 0L1856 0L1856 99L1525 99L1525 306L1844 306L1844 402L1525 402L1525 611L1864 611M2313 710L2208 710L2208 0L2313 0L2313 334L2579 0L2706 0L2453 312L2714 710L2591 710L2386 393L2313 484M3105 710L2996 710L3204 0L3340 0L3548 710L3439 710L3388 525L3156 525L3105 710M3183 428L3361 428L3272 109M3964 710L3859 710L3859 0L4080 0Q4193 0 4257.50 57Q4322 114 4322 212Q4322 263 4299.50 302Q4277 341 4241 363Q4222 374 4202 381Q4244 389 4270 409Q4306 440 4312 508L4330 710L4225 710L4209 528Q4206 493 4194 472Q4182 451 4157 442Q4132 433 4088 433L3964 433L3964 710M3964 99L3964 335L4078 335Q4144 335 4179 304Q4214 273 4214 217Q4214 160 4179 129.50Q4144 99 4078 99M5134 710L4690 710L4690 611L4860 611L4860 99L4690 99L4690 0L5134 0L5134 99L4964 99L4964 611L5134 611M5906.85 710L5797.85 710L6005.85 0L6141.85 0L6349.85 710L6240.85 710L6189.85 525L5957.85 525L5906.85 710M5984.85 428L6162.85 428L6073.85 109M7115.85 710L6671.85 710L6671.85 611L6841.85 611L6841.85 99L6671.85 99L6671.85 0L7115.85 0L7115.85 99L6945.85 99L6945.85 611L7115.85 611"/><path fill="var(--sg,currentColor)" d="M0 273.08h163.85v163.85h-163.85zM5384 546.15h163.85v163.85h-163.85z"/></svg></span>
+    <p class="gate__n" aria-hidden="true"><span data-gate-n>000</span></p>
+    <p class="gate__cells" data-gate-cells aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+    <div class="gate__acts" data-gate-acts>
+      <p class="gate__t" id="gate-t">This site has sound. How would you like to enter?</p>
+      <div class="gate__btns">
+        <button class="btn" type="button" data-gate-enter="sound">Enter with sound</button>
+        <button class="btn btn--line" type="button" data-gate-enter="silent">Enter in silence</button>
+      </div>
+      <p class="gate__note">The sound is made live in your browser. You can switch it at any time.</p>
+    </div>
+  </div>
+</div>
+
+<header class="nav" data-nav>
+  <a class="nav__brand" href="../" aria-label="EKARI.AI, home"><svg class="logo logo--oneline" viewBox="0 0 5977.85 710" role="img" aria-label="EKARI.AI" focusable="false"><path fill="currentColor" d="M0 0h710v163.85h-710zM0 546.15h710v163.85h-710zM1175 710L1070 710L1070 0L1175 0L1175 334L1441 0L1568 0L1315 312L1576 710L1453 710L1248 393L1175 484M1967 710L1858 710L2066 0L2202 0L2410 710L2301 710L2250 525L2018 525L1967 710M2045 428L2223 428L2134 109M2826 710L2721 710L2721 0L2942 0Q3055 0 3119.50 57Q3184 114 3184 212Q3184 263 3161.50 302Q3139 341 3103 363Q3084 374 3064 381Q3106 389 3132 409Q3168 440 3174 508L3192 710L3087 710L3071 528Q3068 493 3056 472Q3044 451 3019 442Q2994 433 2950 433L2826 433L2826 710M2826 99L2826 335L2940 335Q3006 335 3041 304Q3076 273 3076 217Q3076 160 3041 129.50Q3006 99 2940 99M3996 710L3552 710L3552 611L3722 611L3722 99L3552 99L3552 0L3996 0L3996 99L3826 99L3826 611L3996 611M4768.85 710L4659.85 710L4867.85 0L5003.85 0L5211.85 710L5102.85 710L5051.85 525L4819.85 525L4768.85 710M4846.85 428L5024.85 428L4935.85 109M5977.85 710L5533.85 710L5533.85 611L5703.85 611L5703.85 99L5533.85 99L5533.85 0L5977.85 0L5977.85 99L5807.85 99L5807.85 611L5977.85 611"/><path fill="var(--sg,currentColor)" d="M0 273.08h163.85v163.85h-163.85zM4246 546.15h163.85v163.85h-163.85z"/></svg></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="../what-we-build/" data-nav="what-we-build" aria-current="page">What we build</a>
+    <a href="../how-it-works/" data-nav="how-it-works">How it works</a>
+    <a href="../about/" data-nav="about">About</a>
+  </nav>
+  <span class="nav__act">
+    <button class="nav__snd" type="button" aria-pressed="false" data-sound-toggle><span class="vh" data-sound-text>Sound off</span><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+    <a class="btn btn--sm" href="../business-review/" data-nav="business-review">Book a business review</a>
+    <button class="nav__mn" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span class="vh" data-menu-text>Menu</span><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+  </span>
+</header>
+<div class="menu" id="menu" data-menu>
+  <nav aria-label="Menu">
+    <a class="menu__l" href="../" data-nav="home">Home</a>
+    <a class="menu__l" href="../what-we-build/" data-nav="what-we-build" aria-current="page">What we build</a>
+    <a class="menu__l" href="../how-it-works/" data-nav="how-it-works">How it works</a>
+    <a class="menu__l" href="../about/" data-nav="about">About</a>
+  </nav>
+  <a class="btn" href="../business-review/">Book a business review</a>
+</div>
+
+<main id="main" tabindex="-1">
+
+<section class="wb-open on-dark" aria-labelledby="wb-h" data-world="seven" data-world-bg="#0B0C10" data-world-fg="#6B78FF" data-world-sink="0.7" data-wb-open>
+  <div class="wb-open__pin">
+    <header class="wb-open__head">
+      <p class="lab" data-scramble>What we build</p>
+      <h1 class="t-display wb-open__h" id="wb-h" data-split>Seven things we design and build<span class="stop" aria-hidden="true" data-nosplit></span><span class="vh">.</span></h1>
+      <p class="t-lead wb-open__p">Commission one, or have us join several into one system. Each opens below as a working example.</p>
+    </header>
+    <ol class="wb-idx" data-wb-idx>
+      <li><a class="wb-row" href="#marketing" data-wb-row="01"><span class="wb-row__n" aria-hidden="true">01</span><span class="wb-row__t">Marketing and advertising</span><span class="wb-row__p">Campaign ideas, the ads themselves and the page each ad leads to.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>An ad set and its landing page</span></a></li>
+      <li><a class="wb-row" href="#websites" data-wb-row="02"><span class="wb-row__n" aria-hidden="true">02</span><span class="wb-row__t">Websites and online stores</span><span class="wb-row__p">From one landing page to an online store or a customer portal.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>A finished site, designed and built</span></a></li>
+      <li><a class="wb-row" href="#customers" data-wb-row="03"><span class="wb-row__n" aria-hidden="true">03</span><span class="wb-row__t">Customer management (CRM)</span><span class="wb-row__p">Every enquiry, conversation and follow-up in one place.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>One record for every customer</span></a></li>
+      <li><a class="wb-row" href="#workflows" data-wb-row="04"><span class="wb-row__n" aria-hidden="true">04</span><span class="wb-row__t">Workflows and integrations</span><span class="wb-row__p">Routine steps handled automatically, across the tools your team already uses.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>Automated routines and joined-up tools</span></a></li>
+      <li><a class="wb-row" href="#company-systems" data-wb-row="05"><span class="wb-row__n" aria-hidden="true">05</span><span class="wb-row__t">Company-wide systems (ERP)</span><span class="wb-row__p">Orders, stock, projects and finance working from the same facts.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>One system the company runs on</span></a></li>
+      <li><a class="wb-row" href="#custom-software" data-wb-row="06"><span class="wb-row__n" aria-hidden="true">06</span><span class="wb-row__t">Custom software</span><span class="wb-row__p">Tools built around your own rules, when nothing off the shelf fits.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>A tool that knows your rules</span></a></li>
+      <li><a class="wb-row" href="#ai" data-wb-row="07"><span class="wb-row__n" aria-hidden="true">07</span><span class="wb-row__t">AI applications and features</span><span class="wb-row__p">AI that reads, drafts, sorts and answers from your own information, with a person approving what matters.</span><span class="wb-row__r"><span class="wb-row__k">You get</span>Drafts, summaries and answers to approve</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wb-x" id="explorer" aria-label="What we build, one capability at a time" data-wb>
+  <div class="wrap wb-x__grid">
+    <nav class="wb-sel" aria-label="Capabilities" data-wb-sel data-quiet>
+      <div class="artbox wb-sel__art" aria-hidden="true"><canvas class="art" data-wb-num></canvas></div>
+      <p class="wb-sel__k" aria-hidden="true">Seven capabilities</p>
+      <ol class="wb-sel__scroll" data-wb-scroll>
+        <li><a href="#marketing" data-wb-tab="marketing" data-wb-n="01"><i aria-hidden="true">01</i><span class="wb-l">Marketing and advertising</span><span class="wb-s" aria-hidden="true">Marketing</span></a></li>
+        <li><a href="#websites" data-wb-tab="websites" data-wb-n="02"><i aria-hidden="true">02</i><span class="wb-l">Websites and online stores</span><span class="wb-s" aria-hidden="true">Websites</span></a></li>
+        <li><a href="#customers" data-wb-tab="customers" data-wb-n="03"><i aria-hidden="true">03</i><span class="wb-l">Customer management (CRM)</span><span class="wb-s" aria-hidden="true">CRM</span></a></li>
+        <li><a href="#workflows" data-wb-tab="workflows" data-wb-n="04"><i aria-hidden="true">04</i><span class="wb-l">Workflows and integrations</span><span class="wb-s" aria-hidden="true">Workflows</span></a></li>
+        <li><a href="#company-systems" data-wb-tab="company-systems" data-wb-n="05"><i aria-hidden="true">05</i><span class="wb-l">Company-wide systems (ERP)</span><span class="wb-s" aria-hidden="true">ERP</span></a></li>
+        <li><a href="#custom-software" data-wb-tab="custom-software" data-wb-n="06"><i aria-hidden="true">06</i><span class="wb-l">Custom software</span><span class="wb-s" aria-hidden="true">Custom software</span></a></li>
+        <li><a href="#ai" data-wb-tab="ai" data-wb-n="07"><i aria-hidden="true">07</i><span class="wb-l">AI applications and features</span><span class="wb-s" aria-hidden="true">AI</span></a></li>
+      </ol>
+    </nav>
+    <div class="wb-panels" data-wb-panels>
+<span class="wb-anchor" id="win"></span>
+<article class="wbp" id="marketing" data-wb-panel="marketing" aria-labelledby="marketing-h">
+  <header class="wbp__head">
+    <p class="lab">Win more customers</p>
+    <h2 class="t-h1" id="marketing-h">Marketing and advertising</h2>
+    <p class="t-lead">Campaign ideas, the ads themselves and the page each ad leads to, made as one piece of work. Every enquiry is recorded against the message that brought it.</p>
+  </header>
+
+  <div class="wbp__stage">
+    <figure class="wb-mk" data-wb-mk>
+      <figcaption class="vh">A working illustration for an invented cooking school. Three message choices. Choosing one rewrites an advertisement and the web page it leads to, so both say the same thing. Pressing the button on the page adds an enquiry to a short list of example enquiries, each recorded against the message that brought it.</figcaption>
+
+      <div class="wb-mk__top">
+        <p class="ill-tag"><b>Illustration</b> <span>Invented cooking school. Nothing leaves this page.</span></p>
+        <button type="button" class="wb-again wb-mk__reset" data-mk-reset hidden>Start the example again</button>
+      </div>
+
+      <div class="wb-mk__pick" role="group" aria-labelledby="wb-mk-pick">
+        <p class="wb-mk__k" id="wb-mk-pick"><b>1</b> Choose the idea <span>a person decides this</span> <em class="wb-try">Try it</em></p>
+        <div class="wb-mk__opts">
+          <button type="button" class="wb-opt" aria-pressed="true" data-mk-msg="0"><b>Learn one dish properly</b><span>For people who want the skill</span></button>
+          <button type="button" class="wb-opt" aria-pressed="false" data-mk-msg="1"><b>A night out that ends with dinner</b><span>For couples and friends</span></button>
+          <button type="button" class="wb-opt" aria-pressed="false" data-mk-msg="2"><b>Give someone a Saturday class</b><span>For people buying a gift</span></button>
+        </div>
+      </div>
+
+      <div class="wb-mk__flow">
+        <div class="wb-mk__ad">
+          <p class="wb-mk__k"><b>2</b> The ad</p>
+          <div class="ui wb-ui">
+            <div class="ui__bar"><span>Sponsored · Hearth and Ladle</span><i></i></div>
+            <div class="ui-tex wb-mk__tex" aria-hidden="true">
+              <canvas class="art" data-art="rings" data-static data-px="4" data-fg="#2230E8" data-bg="#E9ECFF" data-o='{"tx":-0.55,"ty":0.12,"k":24,"fall":0.8,"point":false,"seed":2}' data-mk-art="0"></canvas>
+              <canvas class="art" data-art="noise" data-static data-px="4" data-fg="#2230E8" data-bg="#E9ECFF" data-o='{"resolve":0.34,"tx":0.5,"ty":0,"point":false,"seed":5}' data-mk-art="1" hidden></canvas>
+              <canvas class="art" data-art="band" data-static data-px="4" data-fg="#2230E8" data-bg="#E9ECFF" data-o='{"dir":"h","from":0.04,"to":0.95,"wob":0.16,"pow":1.3,"seed":1}' data-mk-art="2" hidden></canvas>
+            </div>
+            <div class="ui__body">
+              <p class="ui-h" data-mk-ad-h>Learn one dish properly</p>
+              <p class="ui-sub" data-mk-ad-p>Fresh pasta, start to finish, in one evening.</p>
+              <button type="button" class="ui-btn wb-uibtn" data-mk-go><span data-mk-go-t>See the dates</span></button>
+            </div>
+          </div>
+          <p class="wb-mk__ai"><span class="ui-ai__by">Wording drafted by AI</span><button type="button" class="wb-again" data-mk-again>Try another wording <span data-mk-var>1 of 3</span></button></p>
+        </div>
+
+        <div class="wb-mk__link" aria-hidden="true"><i></i><span>leads to</span><i></i></div>
+
+        <div class="wb-mk__page" data-mk-page>
+          <p class="wb-mk__k"><b>3</b> The page it leads to</p>
+          <div class="ui wb-ui">
+            <div class="ui__bar"><span>hearthandladle.example / classes</span><i></i></div>
+            <div class="ui__body">
+              <p class="ui-h wb-mk__ph"><mark class="wb-carry" data-mk-page-h>Learn one dish properly</mark></p>
+              <p data-mk-page-p>You cook it yourself, with a teacher beside you.</p>
+              <ul class="wb-mk__facts" data-mk-facts><li>One dish per class</li><li>Eight people at most</li><li>Thursday evenings</li></ul>
+              <button type="button" class="ui-btn wb-uibtn" data-mk-book><span data-mk-book-t>Book a place</span></button>
+              <p class="wb-mk__hint">Press it. Your enquiry joins the list below.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wb-mk__worked">
+        <p class="wb-mk__k"><b>4</b> Each enquiry, and the message that brought it</p>
+        <div class="wb-mk__led">
+          <ol class="wb-mk__list" data-mk-list aria-label="Example enquiries, newest first">
+            <li data-m="1"><b>Lucy W.</b><span>2 places, Friday</span><em>Night out</em></li>
+            <li data-m="0"><b>Dee M.</b><span>1 place, Thursday</span><em>One dish</em></li>
+            <li data-m="2"><b>Imran H.</b><span>1 gift class</span><em>Gift</em></li>
+            <li data-m="1"><b>Sara and Ben</b><span>2 places, Friday</span><em>Night out</em></li>
+            <li data-m="0"><b>Joel T.</b><span>1 place, Thursday</span><em>One dish</em></li>
+            <li data-m="1"><b>Ana P.</b><span>2 places, Friday</span><em>Night out</em></li>
+          </ol>
+          <div class="wb-mk__tally">
+            <ul class="wb-mk__bars" data-mk-bars aria-label="Enquiries in the list, by message">
+              <li data-mk-row="0" class="is-on"><span>Learn one dish properly</span><i style="--v:67"></i><b>2</b></li>
+              <li data-mk-row="1"><span>A night out that ends with dinner</span><i style="--v:100"></i><b>3</b></li>
+              <li data-mk-row="2"><span>Give someone a Saturday class</span><i style="--v:33"></i><b>1</b></li>
+            </ul>
+            <div class="ui-ai wb-mk__sum">
+              <span class="ui-ai__by">Summary drafted by AI</span>
+              <p data-mk-sum>6 enquiries are listed. The night out message brought 3 of them. What to do with that is your decision.</p>
+            </div>
+          </div>
+        </div>
+        <p class="vh" aria-live="polite" data-mk-live></p>
+      </div>
+    </figure>
+  </div>
+
+  <div class="wbp__notes">
+    <div><h3>Made as one piece</h3><p>The idea, the creative work, the page each ad leads to, and the tracking that ties an enquiry to the ad it came from.</p></div>
+    <div><h3>Running it is a separate question</h3><p>We can design and build the campaign and its tools. Whether we also run it month to month is something to agree with you, never assumed.</p></div>
+  </div>
+
+  <footer class="wbp__foot">
+    <a class="btn" href="../business-review/?topic=marketing">Book a business review</a>
+  </footer>
+</article>
+
+<article class="wbp wbp--wide" id="websites" data-wb-panel="websites" aria-labelledby="websites-h">
+  <header class="wbp__head">
+    <p class="lab">Websites and online stores</p>
+    <h2 class="t-h1" id="websites-h">A website that looks like you, and sells</h2>
+    <p class="t-lead">Your site should not look like ours, or like anyone else's. Here is one invented furniture maker with three different identities. Each could be the right answer for a different owner.</p>
+  </header>
+
+  <div class="wbp__stage">
+    <figure class="ws-fig" data-ws data-dir="quiet" data-view="desktop">
+      <figcaption class="vh">An illustration. The home page of an invented furniture maker, Oak and Line, designed three ways. Quiet is a warm paper page with a fine serif and line drawings with measurements. Bold is a dark green page with very large capital letters and one yellow chair. Graphic is a grid of rounded colour tiles with furniture built from simple shapes. All three say the same words, show the same three pieces with prices in dollars, and keep the action Plan a piece at the top and again straight after the prices. Two switches change the identity and the screen size.</figcaption>
+
+      <div class="ws-bar">
+        <p class="ws-cue"><b>Same business, three identities.</b> <span>Switch between them.</span></p>
+        <div class="ws-seg" role="group" aria-label="Identity">
+          <button type="button" aria-pressed="true" data-ws-dir="quiet">Quiet</button>
+          <button type="button" aria-pressed="false" data-ws-dir="bold">Bold</button>
+          <button type="button" aria-pressed="false" data-ws-dir="graphic">Graphic</button>
+        </div>
+        <div class="ws-seg ws-seg--view" role="group" aria-label="Screen size" data-ws-views hidden>
+          <button type="button" aria-pressed="true" data-ws-view="desktop">Desktop</button>
+          <button type="button" aria-pressed="false" data-ws-view="phone">Phone</button>
+        </div>
+      </div>
+
+      <div class="ws-chrome" aria-hidden="true"><span class="ws-chrome__dots"><i></i><i></i><i></i></span><span class="ws-chrome__url">oakandline.example</span></div>
+      <p class="ill-tag ws-ill"><b>Illustration</b> <span>An invented furniture maker. Its links are switched off.</span></p>
+
+      <div class="ws-shots" data-ws-shots>
+        <div class="ws-shot" data-ws-shot>
+          <p class="ws-shot__lab" data-ws-shot-lab hidden>When the page opens</p>
+          <div class="ws-vp" data-ws-vp>
+
+            <!-- Quiet -->
+            <div class="ws-site ws-q" data-ws-site="quiet" aria-hidden="true">
+              <div class="ws-plain">Quiet</div>
+              <div class="ws-q__top">
+                <span class="ws-q__nav"><span>Pieces</span><span>Workshop</span></span>
+                <span class="ws-q__logo">Oak <i>&amp;</i> Line</span>
+                <span class="ws-q__nav ws-q__nav--r"><span>Journal</span><span class="ws-q__act">Plan a piece</span></span>
+              </div>
+              <div class="ws-q__hero">
+                <div class="ws-q__say">
+                  <div class="ws-q__k">Furniture made to order</div>
+                  <div class="ws-q__h">Furniture made for the room it lives in.</div>
+                  <div class="ws-q__p">Tables, shelving and chairs, designed with you and built in our own workshop.</div>
+                  <span class="ws-q__link">Plan a piece</span>
+                </div>
+                <svg class="ws-q__draw" viewBox="0 0 520 380" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <g stroke="#D3C7B3" stroke-width="1"><rect x="318" y="34" width="150" height="128"/><path d="M393 34v128M318 98h150"/></g>
+                  <g stroke="#2A2520" stroke-width="1.3">
+                    <path d="M16 330h488"/>
+                    <path d="M262 14v62"/><path d="M226 112c4-22 18-36 36-36s32 14 36 36z"/>
+                    <rect x="112" y="198" width="304" height="10" rx="1"/>
+                    <path d="M130 208l-8 122M139 208l-5 122M398 208l8 122M389 208l5 122M126 290h276"/>
+                    <path d="M300 198c-9-9-9-24-1-31h12c8 7 8 22-1 31zM305 167c-2-16-9-26-18-33M305 167c2-18 8-30 20-38M305 150c-6-6-14-9-22-9"/>
+                    <path d="M42 250h64v7H42zM44 250l-9-92M52 250l-8-90M35 158l9 2M46 257l-6 73M102 257l7 73M39 196l8 1"/>
+                  </g>
+                  <g stroke="#8A5A33" stroke-width="1"><path d="M112 352h304M112 346v12M416 346v12M456 198v132M450 198h12M450 330h12"/></g>
+                  <g fill="#8A5A33" stroke="none" font-size="12" font-family="inherit"><text x="264" y="372" text-anchor="middle">240 cm</text><text x="470" y="268">75 cm</text></g>
+                </svg>
+              </div>
+              <div class="ws-q__row">
+                <div class="ws-q__item">
+                  <svg viewBox="0 0 160 110" fill="none" stroke="#2A2520" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="38" width="124" height="6" rx="1"/><path d="M27 44l-4 56M33 44l-2 56M133 44l4 56M127 44l2 56M25 84h110"/></svg>
+                  <div class="ws-q__no">No. 1</div><div class="ws-q__name">The long table</div><div class="ws-q__spec">Oak. Seats eight.</div><div class="ws-q__price">from $2,400.00</div>
+                </div>
+                <div class="ws-q__item">
+                  <svg viewBox="0 0 160 110" fill="none" stroke="#2A2520" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="56" y="10" width="48" height="26" rx="3"/><path d="M68 10v26M80 10v26M92 10v26M60 36v22M100 36v22M50 58h60l-4 8H54zM55 66l-3 36M105 66l3 36"/></svg>
+                  <div class="ws-q__no">No. 2</div><div class="ws-q__name">The reading chair</div><div class="ws-q__spec">Ash. Woven seat.</div><div class="ws-q__price">$640.00</div>
+                </div>
+                <div class="ws-q__item">
+                  <svg viewBox="0 0 160 110" fill="none" stroke="#2A2520" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M40 8v94M120 8v94M40 26h80M40 52h80M40 78h80M40 102h80"/><rect x="48" y="36" width="6" height="16"/><rect x="56" y="32" width="5" height="20"/><rect x="63" y="38" width="8" height="14"/><circle cx="100" cy="70" r="7"/><rect x="84" y="14" width="24" height="12"/></svg>
+                  <div class="ws-q__no">No. 3</div><div class="ws-q__name">The wall shelf</div><div class="ws-q__spec">Walnut. Made to your wall.</div><div class="ws-q__price">from $380.00</div>
+                </div>
+              </div>
+              <div class="ws-q__shop">
+                <div>Every piece is drawn, cut and finished by the same four people.</div>
+                <span class="ws-q__btn">Plan a piece</span>
+              </div>
+            </div>
+
+            <!-- Bold -->
+            <div class="ws-site ws-b" data-ws-site="bold" aria-hidden="true">
+              <div class="ws-plain">Bold</div>
+              <div class="ws-b__top">
+                <span class="ws-b__logo">Oak&amp;Line</span>
+                <span class="ws-b__nav"><span>Pieces</span><span>Workshop</span><span>Journal</span></span>
+                <span class="ws-b__pill">Plan a piece</span>
+              </div>
+              <div class="ws-b__hero">
+                <div class="ws-b__h">Furniture made <br>for the room <br>it lives in.</div>
+                <svg class="ws-b__chair" viewBox="0 0 300 420" fill="#F0B429"><path d="M56 18h40l26 206-38 6zM72 220h180l8 40H80zM84 260h22l-8 152H76zM226 260h24l14 152h-22zM102 150l130 10 2 18-128-8zM214 172l18 2 4 48h-18z"/></svg>
+                <div class="ws-b__say">
+                  <div class="ws-b__k">Furniture made to order</div>
+                  <div class="ws-b__p">Tables, shelving and chairs, designed with you and built in our own workshop.</div>
+                  <span class="ws-b__btn">Plan a piece</span>
+                </div>
+              </div>
+              <div class="ws-b__strip"><span>Tables</span><i></i><span>Shelving</span><i></i><span>Chairs</span><i></i><span>Made to order</span></div>
+              <div class="ws-b__row">
+                <div class="ws-b__item">
+                  <svg viewBox="0 0 160 110" fill="#F1EBDD"><rect x="10" y="36" width="140" height="13"/><path d="M22 49h13l-6 55h-9zM125 49h13l2 55h-9z"/></svg>
+                  <div class="ws-b__name">The long table</div><div class="ws-b__spec">Oak. Seats eight.</div><div class="ws-b__price">from $2,400.00</div>
+                </div>
+                <div class="ws-b__item">
+                  <svg viewBox="0 0 160 110" fill="#F1EBDD"><rect x="52" y="6" width="56" height="34" rx="4"/><path d="M56 40h8v18h-8zM96 40h8v18h-8zM46 58h68v13H46zM50 71h11l-4 34h-9zM99 71h11l2 34h-9z"/></svg>
+                  <div class="ws-b__name">The reading chair</div><div class="ws-b__spec">Ash. Woven seat.</div><div class="ws-b__price">$640.00</div>
+                </div>
+                <div class="ws-b__item">
+                  <svg viewBox="0 0 160 110"><path fill="#F1EBDD" fill-rule="evenodd" d="M38 6h84v98H38zM48 16v18h64V16zM48 44v18h64V44zM48 72v22h64V72z"/><rect x="54" y="48" width="8" height="14" fill="#F0B429"/><rect x="64" y="46" width="6" height="16" fill="#F0B429"/><circle cx="98" cy="86" r="7" fill="#F0B429"/></svg>
+                  <div class="ws-b__name">The wall shelf</div><div class="ws-b__spec">Walnut. Made to your wall.</div><div class="ws-b__price">from $380.00</div>
+                </div>
+              </div>
+              <div class="ws-b__shop">
+                <div>Every piece is drawn, cut and finished by the same four people.</div>
+                <span class="ws-b__pill">Plan a piece</span>
+              </div>
+            </div>
+
+            <!-- Graphic -->
+            <div class="ws-site ws-g" data-ws-site="graphic" aria-hidden="true">
+              <div class="ws-plain">Graphic</div>
+              <div class="ws-g__top">
+                <span class="ws-g__logo">oak&amp;line</span>
+                <span class="ws-g__nav"><span>Pieces</span><span>Workshop</span><span>Journal</span></span>
+                <span class="ws-g__pill">Plan a piece</span>
+              </div>
+              <div class="ws-g__grid">
+                <div class="ws-g__t ws-g__t--say">
+                  <div class="ws-g__k">Furniture made to order</div>
+                  <div class="ws-g__h">Furniture made for the room it <em>lives</em> in.</div>
+                  <div class="ws-g__p">Tables, shelving and chairs, designed with you and built in our own workshop.</div>
+                  <span class="ws-g__btn">Plan a piece</span>
+                </div>
+                <div class="ws-g__t ws-g__t--a">
+                  <svg viewBox="0 0 200 150"><circle cx="150" cy="38" r="22" fill="#F3A6B5"/><path d="M72 52a28 28 0 0 0 56 0z" fill="#1E7B70"/><circle cx="100" cy="42" r="10" fill="#1D1B22"/><rect x="20" y="80" width="160" height="18" rx="9" fill="#1D1B22"/><rect x="42" y="98" width="14" height="44" fill="#1D1B22"/><rect x="144" y="98" width="14" height="44" fill="#1D1B22"/></svg>
+                </div>
+                <div class="ws-g__t ws-g__t--b">
+                  <svg viewBox="0 0 120 150"><circle cx="60" cy="42" r="32" fill="#1D1B22"/><rect x="54" y="72" width="12" height="16" fill="#1D1B22"/><rect x="22" y="86" width="76" height="16" rx="8" fill="#F4C533"/><rect x="30" y="102" width="11" height="40" fill="#1D1B22"/><rect x="79" y="102" width="11" height="40" fill="#1D1B22"/></svg>
+                </div>
+                <div class="ws-g__t ws-g__t--c"><div>Made to fit your room, to the centimetre.</div></div>
+              </div>
+              <div class="ws-g__row">
+                <div class="ws-g__item ws-g__item--1">
+                  <span class="ws-g__n">01</span>
+                  <svg viewBox="0 0 160 110"><path d="M60 20a20 20 0 0 0 40 0z" fill="#F3A6B5"/><circle cx="80" cy="14" r="6" fill="#1E7B70"/><rect x="14" y="40" width="132" height="15" rx="7.5" fill="#1D1B22"/><rect x="32" y="55" width="12" height="46" fill="#1D1B22"/><rect x="116" y="55" width="12" height="46" fill="#1D1B22"/></svg>
+                  <div class="ws-g__name">The long table</div><div class="ws-g__spec">Oak. Seats eight.</div><div class="ws-g__price">from $2,400.00</div>
+                </div>
+                <div class="ws-g__item ws-g__item--2">
+                  <span class="ws-g__n">02</span>
+                  <svg viewBox="0 0 160 110"><circle cx="80" cy="30" r="24" fill="#F4C533"/><rect x="75" y="50" width="10" height="12" fill="#1D1B22"/><rect x="46" y="60" width="68" height="14" rx="7" fill="#1D1B22"/><rect x="54" y="74" width="10" height="30" fill="#1D1B22"/><rect x="96" y="74" width="10" height="30" fill="#1D1B22"/></svg>
+                  <div class="ws-g__name">The reading chair</div><div class="ws-g__spec">Ash. Woven seat.</div><div class="ws-g__price">$640.00</div>
+                </div>
+                <div class="ws-g__item ws-g__item--3">
+                  <span class="ws-g__n">03</span>
+                  <svg viewBox="0 0 160 110"><rect x="30" y="8" width="100" height="28" rx="6" fill="#1D1B22"/><rect x="30" y="41" width="100" height="28" rx="6" fill="#B7A6EE"/><rect x="30" y="74" width="100" height="28" rx="6" fill="#1D1B22"/><circle cx="52" cy="22" r="8" fill="#F4C533"/><rect x="70" y="14" width="34" height="16" rx="3" fill="#F3A6B5"/><rect x="42" y="47" width="10" height="18" fill="#1E7B70"/><rect x="55" y="47" width="10" height="18" fill="#1D1B22"/><circle cx="108" cy="55" r="8" fill="#F4C533"/><rect x="44" y="82" width="42" height="12" rx="6" fill="#F3A6B5"/><circle cx="112" cy="88" r="7" fill="#F4C533"/></svg>
+                  <div class="ws-g__name">The wall shelf</div><div class="ws-g__spec">Walnut. Made to your wall.</div><div class="ws-g__price">from $380.00</div>
+                </div>
+              </div>
+              <div class="ws-g__shop">
+                <span class="ws-g__dots"><i></i><i></i><i></i><i></i></span>
+                <div>Every piece is drawn, cut and finished by the same four people.</div>
+                <span class="ws-g__pill">Plan a piece</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <p class="ws-why" data-ws-why aria-live="polite"><b>Quiet.</b> Warm paper, a fine serif and drawings with real measurements. For a maker whose customers come for care and calm.</p>
+    </figure>
+  </div>
+
+  <div class="wbp__notes ws-notes">
+    <div><h3>The next step is always in reach</h3><p>In all three, "Plan a piece" sits at the top of the page, in the opening and again straight after the prices. Nobody has to hunt for how to buy.</p></div>
+    <div><h3>Prices one scroll down</h3><p>The three pieces, what they are made of and what they cost come straight after the opening. A buyer can decide without opening a second page.</p></div>
+    <div><h3 data-ws-note-h>As good on a phone</h3><p data-ws-note-p>Most visitors arrive on one. Each identity is set again for a small screen, with the same words and the same route to an order.</p></div>
+  </div>
+  <p class="ws-scope">The same care goes into a single landing page for one campaign, an online store that takes orders and payment, or a customer portal where your clients sign in to see their own orders and documents.</p>
+
+  <footer class="wbp__foot">
+    <a class="btn" href="../business-review/?topic=websites">Book a business review</a>
+  </footer>
+</article>
+
+<span class="wb-anchor" id="run"></span>
+<article class="wbp wr" id="customers" data-wb-panel="customers" aria-labelledby="customers-h">
+  <header class="wbp__head wr-head">
+    <p class="lab">Know every customer</p>
+    <h2 class="t-h1" id="customers-h">Customer management (CRM)</h2>
+    <p class="t-lead">Every enquiry, conversation and follow-up in one place. It notices who is waiting, AI drafts the reply, and a person sends it.</p>
+  </header>
+
+  <div class="wbp__stage wr-stage wr-stage--mist">
+    <div class="wr-top">
+      <p class="ill-tag wr-ill"><b>Illustration</b> <span>Invented practice and people. Nothing is sent.</span></p>
+      <button class="wr-reset" type="button" data-wr-reset hidden>Start the example again</button>
+    </div>
+    <div class="wr-crm" data-wr-crm>
+      <div class="wr-crm__side">
+        <div class="wr-crm__top">
+          <h3 class="wr-crm__day">Today</h3>
+          <dl class="wr-crm__counts" aria-live="polite">
+            <div><dd data-wr-count="reply">2</dd><dt>need a reply</dt></div>
+            <div><dd data-wr-count="quiet">1</dd><dt>gone quiet</dt></div>
+            <div><dd data-wr-count="ok">1</dd><dt>up to date</dt></div>
+          </dl>
+        </div>
+        <ul class="wr-crm__list" data-wr-list>
+          <li data-wr-item="daniel" data-status="reply"><a class="wr-crm__pick" href="#wr-rec-daniel" data-wr-pick="daniel"><span class="wr-crm__name">Daniel K.</span><span class="wr-crm__last">Proposal sent on Thursday</span><span class="wr-tag" data-wr-tag>Needs a reply</span></a></li>
+          <li data-wr-item="mei" data-status="reply"><a class="wr-crm__pick" href="#wr-rec-mei" data-wr-pick="mei"><span class="wr-crm__name">Mei L.</span><span class="wr-crm__last">Asked a question yesterday</span><span class="wr-tag" data-wr-tag>Needs a reply</span></a></li>
+          <li data-wr-item="tom" data-status="quiet"><a class="wr-crm__pick" href="#wr-rec-tom" data-wr-pick="tom"><span class="wr-crm__name">Tom B.</span><span class="wr-crm__last">No word since the proposal</span><span class="wr-tag" data-wr-tag>Gone quiet</span></a></li>
+          <li data-wr-item="priya" data-status="ok"><a class="wr-crm__pick" href="#wr-rec-priya" data-wr-pick="priya"><span class="wr-crm__name">Priya N.</span><span class="wr-crm__last">Signed last week</span><span class="wr-tag" data-wr-tag>Up to date</span></a></li>
+        </ul>
+      </div>
+
+      <div class="wr-crm__main" data-wr-records>
+        <section class="wr-rec" id="wr-rec-daniel" data-wr-rec="daniel" aria-labelledby="wr-rec-daniel-h" tabindex="-1">
+          <header class="wr-rec__head"><div><h3 class="wr-rec__name" id="wr-rec-daniel-h">Daniel K.</h3><p class="wr-rec__who">Owner of a corner bookshop</p></div><span class="wr-tag" data-wr-rectag>Needs a reply</span></header>
+          <ol class="wr-rec__log" data-wr-log>
+            <li><span>Mon</span><p>Asked about monthly bookkeeping through the website.</p></li>
+            <li><span>Tue</span><p>Call with Rosa. Her notes were saved to this record.</p></li>
+            <li><span>Thu</span><p>Proposal sent.</p></li>
+          </ol>
+          <div class="wr-draft" data-wr-draft>
+            <p class="wr-draft__by" data-wr-by>Follow-up drafted by AI</p>
+            <p class="wr-draft__text" data-wr-text>Hi Daniel, I wanted to check the proposal reached you. Happy to talk it through whenever suits, and to adjust the monthly scope if that would help.</p>
+            <label class="vh" for="wr-edit-daniel">Edit the follow-up to Daniel</label>
+            <textarea class="wr-draft__edit" id="wr-edit-daniel" data-wr-area rows="4" hidden></textarea>
+            <p class="wr-draft__who" data-wr-who>Waiting for Rosa to check and send</p>
+            <div class="wr-draft__acts" data-wr-acts><span class="wb-try">Try it</span><button class="wr-do" type="button" data-wr-edit>Edit</button><button class="wr-do wr-do--go" type="button" data-wr-send>Send as Rosa</button></div>
+          </div>
+        </section>
+
+        <section class="wr-rec" id="wr-rec-mei" data-wr-rec="mei" aria-labelledby="wr-rec-mei-h" tabindex="-1">
+          <header class="wr-rec__head"><div><h3 class="wr-rec__name" id="wr-rec-mei-h">Mei L.</h3><p class="wr-rec__who">Runs a pottery studio</p></div><span class="wr-tag" data-wr-rectag>Needs a reply</span></header>
+          <ol class="wr-rec__log" data-wr-log>
+            <li><span>March</span><p>Became a client.</p></li>
+            <li><span>Last week</span><p>Monthly figures sent and read.</p></li>
+            <li><span>Yesterday</span><p>Asked by email how to record her new kiln.</p></li>
+          </ol>
+          <div class="wr-draft" data-wr-draft>
+            <p class="wr-draft__by" data-wr-by>Follow-up drafted by AI</p>
+            <p class="wr-draft__text" data-wr-text>Hi Mei, good question. I will look at how the kiln should be recorded and come back to you by Friday with a clear answer.</p>
+            <label class="vh" for="wr-edit-mei">Edit the follow-up to Mei</label>
+            <textarea class="wr-draft__edit" id="wr-edit-mei" data-wr-area rows="4" hidden></textarea>
+            <p class="wr-draft__who" data-wr-who>Waiting for Rosa to check and send</p>
+            <div class="wr-draft__acts" data-wr-acts><span class="wb-try">Try it</span><button class="wr-do" type="button" data-wr-edit>Edit</button><button class="wr-do wr-do--go" type="button" data-wr-send>Send as Rosa</button></div>
+          </div>
+        </section>
+
+        <section class="wr-rec" id="wr-rec-tom" data-wr-rec="tom" aria-labelledby="wr-rec-tom-h" tabindex="-1">
+          <header class="wr-rec__head"><div><h3 class="wr-rec__name" id="wr-rec-tom-h">Tom B.</h3><p class="wr-rec__who">Owner of a cafe</p></div><span class="wr-tag" data-wr-rectag>Gone quiet</span></header>
+          <ol class="wr-rec__log" data-wr-log>
+            <li><span>3 weeks ago</span><p>First conversation with Rosa.</p></li>
+            <li><span>2 weeks ago</span><p>Proposal sent.</p></li>
+            <li><span>Since</span><p>No reply. The system noticed and raised it today.</p></li>
+          </ol>
+          <div class="wr-draft" data-wr-draft>
+            <p class="wr-draft__by" data-wr-by>A gentle nudge, drafted by AI</p>
+            <p class="wr-draft__text" data-wr-text>Hi Tom, no pressure at all. If now is not the right time, tell me and I will check back with you in the spring.</p>
+            <label class="vh" for="wr-edit-tom">Edit the follow-up to Tom</label>
+            <textarea class="wr-draft__edit" id="wr-edit-tom" data-wr-area rows="4" hidden></textarea>
+            <p class="wr-draft__who" data-wr-who>Waiting for Rosa to check and send</p>
+            <div class="wr-draft__acts" data-wr-acts><span class="wb-try">Try it</span><button class="wr-do" type="button" data-wr-edit>Edit</button><button class="wr-do wr-do--go" type="button" data-wr-send>Send as Rosa</button></div>
+          </div>
+        </section>
+
+        <section class="wr-rec" id="wr-rec-priya" data-wr-rec="priya" aria-labelledby="wr-rec-priya-h" tabindex="-1">
+          <header class="wr-rec__head"><div><h3 class="wr-rec__name" id="wr-rec-priya-h">Priya N.</h3><p class="wr-rec__who">Furniture maker</p></div><span class="wr-tag" data-wr-rectag>Up to date</span></header>
+          <ol class="wr-rec__log" data-wr-log>
+            <li><span>Last week</span><p>Signed.</p></li>
+            <li><span>Mon</span><p>Welcome pack sent by Rosa.</p></li>
+            <li><span>Next</span><p>First monthly review, already in the diary.</p></li>
+          </ol>
+          <p class="wr-rec__calm">Nothing is waiting on you here.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="wbp__notes wr-notes">
+    <div><h3>It fills itself in</h3><p>Enquiries from your website, email and ads can land on the right record without anyone retyping them.</p></div>
+    <div><h3>Built for you, or set up for you</h3><p>We can set up and extend an established product, or build a record that fits how you sell. We explain the trade-off first.</p></div>
+  </div>
+
+  <footer class="wbp__foot wr-foot"><a class="btn" href="../business-review/?topic=customers">Book a business review</a></footer>
+</article>
+
+<span class="wb-anchor" id="connected"></span>
+<article class="wbp wr" id="workflows" data-wb-panel="workflows" aria-labelledby="workflows-h">
+  <header class="wbp__head wr-head">
+    <p class="lab">Less work done by hand</p>
+    <h2 class="t-h1" id="workflows-h">Workflows and integrations</h2>
+    <p class="t-lead">Routine steps handled automatically, across the tools your team already uses. Software takes the repeatable steps. Your people keep the judgement.</p>
+  </header>
+
+  <section class="wr-part" aria-labelledby="wr-part-1">
+    <h3 class="wr-part__h" id="wr-part-1"><span>Part 1 · Automation</span>Which steps move to software</h3>
+    <div class="wbp__stage wr-stage">
+      <div class="wr-top"><p class="ill-tag wr-ill"><b>Illustration</b> <span>Invented workshop. Steps are counted, not timed.</span></p></div>
+    <div class="wr-flow" data-wr-flow>
+      <!-- the switch is a pair of radio buttons, so it works by keyboard and with scripts off -->
+      <input class="wr-flow__r vh" type="radio" name="wr-flow" id="wr-flow-today" value="today">
+      <input class="wr-flow__r vh" type="radio" name="wr-flow" id="wr-flow-system" value="system" checked>
+      <div class="wr-flow__bar">
+        <p class="wr-flow__title"><span class="wr-flow__eg">One routine</span> A supplier delivery arrives</p>
+        <div class="wr-flow__sw"><span class="wb-try">Try it</span><div class="wr-switch" role="group" aria-label="Show this routine">
+          <label class="wr-switch__o wr-switch__o--today" for="wr-flow-today">Today</label>
+          <label class="wr-switch__o wr-switch__o--system" for="wr-flow-system">With the system</label>
+        </div></div>
+      </div>
+
+      <div class="wr-flow__board">
+        <p class="wr-flow__lane wr-flow__lane--p"><span>A person does this</span></p>
+        <p class="wr-flow__lane wr-flow__lane--s"><span>The system does this</span></p>
+        <ol class="wr-flow__steps">
+          <li class="wr-step"><div class="wr-step__tile"><span class="wr-step__n">1</span><span class="wr-step__t"><span class="wr-step__a">Sign for the delivery</span></span></div></li>
+          <li class="wr-step wr-step--sys wr-step--chk"><div class="wr-step__tile"><span class="wr-step__n">2</span><span class="wr-step__t"><span class="wr-step__a">Type the delivery note into the stock sheet</span><span class="wr-step__b">AI reads the delivery note from a photo</span></span><span class="wr-step__chk">A person checks</span></div></li>
+          <li class="wr-step wr-step--sys"><div class="wr-step__tile"><span class="wr-step__n">3</span><span class="wr-step__t"><span class="wr-step__a">Compare it with what was ordered</span><span class="wr-step__b">Compared with what was ordered</span></span></div></li>
+          <li class="wr-step"><div class="wr-step__tile"><span class="wr-step__n">4</span><span class="wr-step__t"><span class="wr-step__a">Decide what to do about anything missing</span></span></div></li>
+          <li class="wr-step wr-step--sys"><div class="wr-step__tile"><span class="wr-step__n">5</span><span class="wr-step__t"><span class="wr-step__a">Update what is available to sell</span><span class="wr-step__b">Stock updated everywhere it shows</span></span></div></li>
+          <li class="wr-step wr-step--sys wr-step--chk"><div class="wr-step__tile"><span class="wr-step__n">6</span><span class="wr-step__t"><span class="wr-step__a">Match the invoice and pass it to accounts</span><span class="wr-step__b">Invoice matched and passed to accounts</span></span><span class="wr-step__chk">A person checks</span></div></li>
+          <li class="wr-step wr-step--sys"><div class="wr-step__tile"><span class="wr-step__n">7</span><span class="wr-step__t"><span class="wr-step__a">Tell the team it has arrived</span><span class="wr-step__b">The team is told it has arrived</span></span></div></li>
+        </ol>
+      </div>
+
+      <div class="wr-flow__sum" aria-live="polite">
+        <p class="wr-flow__count wr-flow__count--today"><span><b>7</b> steps done by hand</span><span><b>0</b> left to the system</span></p>
+        <p class="wr-flow__count wr-flow__count--system"><span><b>2</b> steps done by hand</span><span><b>2</b> checked by a person</span><span><b>3</b> left to the system</span></p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="wr-part" aria-labelledby="wr-part-2">
+    <h3 class="wr-part__h" id="wr-part-2"><span>Part 2 · Integration</span>How the tools you already use are joined</h3>
+    <p class="wr-part__p">Steps 5 and 6 only work when stock and accounts can see what arrived. Here is the same workshop when a customer order comes in: entered once, then passed to every tool that needs it.</p>
+    <div class="wbp__stage wr-stage wr-stage--dark on-dark">
+      <div class="wr-top"><p class="ill-tag wr-ill"><b>Illustration</b> <span>Invented order. Your tools will differ.</span></p></div>
+    <figure class="wr-hub is-done" data-wr-hub>
+      <figcaption class="vh">A diagram of five tools around one shared record. One new order arrives through the website and reaches the customer system, stock, the calendar and accounts in turn. Each tool shows what changed.</figcaption>
+      <svg class="wr-hub__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <line x1="50" y1="14" x2="50" y2="50"/><line x1="16" y1="50" x2="50" y2="50"/><line x1="84" y1="50" x2="50" y2="50"/><line x1="16" y1="86" x2="50" y2="50"/><line x1="84" y1="86" x2="50" y2="50"/>
+      </svg>
+
+      <div class="wr-tool wr-tool--web" data-wr-tool="0">
+        <p class="wr-tool__k"><i class="wr-tool__n" aria-hidden="true">1</i>Website</p>
+        <p class="wr-tool__v"><span class="wr-tool__was">Waiting for orders</span><span class="wr-tool__now">Order 1042 received</span></p>
+      </div>
+      <div class="wr-tool wr-tool--crm" data-wr-tool="1">
+        <p class="wr-tool__k"><i class="wr-tool__n" aria-hidden="true">2</i>Customer system</p>
+        <p class="wr-tool__v"><span class="wr-tool__was">Priya N. last ordered in March</span><span class="wr-tool__now">Order added to Priya N.</span></p>
+      </div>
+      <div class="wr-tool wr-tool--stock" data-wr-tool="2">
+        <p class="wr-tool__k"><i class="wr-tool__n" aria-hidden="true">3</i>Stock</p>
+        <p class="wr-tool__v"><span class="wr-tool__was">Oak frame kits: 6</span><span class="wr-tool__now">Oak frame kits: 5</span></p>
+      </div>
+      <div class="wr-tool wr-tool--cal" data-wr-tool="3">
+        <p class="wr-tool__k"><i class="wr-tool__n" aria-hidden="true">4</i>Calendar</p>
+        <p class="wr-tool__v"><span class="wr-tool__was">Wednesday: free</span><span class="wr-tool__now">Delivery booked, Wednesday</span></p>
+      </div>
+      <div class="wr-tool wr-tool--acc" data-wr-tool="4">
+        <p class="wr-tool__k"><i class="wr-tool__n" aria-hidden="true">5</i>Accounts</p>
+        <p class="wr-tool__v"><span class="wr-tool__was">Nothing to invoice</span><span class="wr-tool__now">Invoice drafted for a person to check</span></p>
+      </div>
+
+      <div class="wr-hub__core" data-wr-core>
+        <p class="wr-hub__k">One shared record</p>
+        <p class="wr-hub__v"><span class="mark wr-hub__rest" data-wr-rest aria-hidden="true"></span><span>Order 1042 · Oak frame kit</span></p>
+      </div>
+
+      <div class="wr-hub__go">
+        <span class="wb-try" data-wr-cue hidden>Try it</span>
+        <button class="wr-do wr-do--light" type="button" data-wr-play hidden>A new order arrives</button>
+        <p class="wr-hub__say" data-wr-say aria-live="polite">Entered once on the website. Five tools already know.</p>
+      </div>
+      <span class="wr-hub__mark" data-wr-mark aria-hidden="true"></span>
+    </figure>
+    </div>
+  </section>
+
+  <div class="wbp__notes wr-notes">
+    <div><h3>We start from how it runs today</h3><p>What already works stays. Only the repeated effort moves: orders, onboarding, approvals, rotas, reports, invoices.</p></div>
+    <div><h3>The tools you like can stay</h3><p>We connect what you already use, and replace a tool only when you decide to.</p></div>
+    <div><h3>Mostly careful engineering</h3><p>Connecting tools is plain, dependable software. AI helps at the edges, reading a delivery note or an emailed order into the same record.</p></div>
+  </div>
+
+  <footer class="wbp__foot wr-foot"><a class="btn" href="../business-review/?topic=workflows">Book a business review</a></footer>
+</article>
+
+<article class="wbp" id="company-systems" data-wb-panel="company" aria-labelledby="company-systems-h">
+  <header class="wbp__head wbu-head">
+    <p class="lab">Company-wide systems (ERP)</p>
+    <h2 class="t-h1" id="company-systems-h">Run the whole company from the same facts</h2>
+    <p class="t-lead">ERP stands for enterprise resource planning. In everyday terms it is one system that holds what the company runs on, so orders, stock, projects and finance all work from the same facts.</p>
+  </header>
+
+  <div class="wbp__stage wbu-stage">
+    <figure class="wbu-erp" data-wbu-erp>
+      <figcaption class="wbu-erp__cap"><span class="wbu-tag"><b>Illustration</b> An invented workshop <span class="wbu-tag__d">Today: Mon 17 March</span></span><span><b>One order, seen from every desk.</b> Each <mark class="wbu-same">highlighted</mark> fact is stored once and shown at every desk that needs it. <b class="wbu-try">Try it:</b> <span class="wbu-try">pick another order.</span></span></figcaption>
+      <div class="wbu-erp__grid">
+        <div class="wbu-erp__orders">
+          <h3 class="wbu-h">Orders</h3>
+          <ul class="wbu-picks">
+            <li><button type="button" data-wbu-pick="1042" aria-pressed="true"><span class="wbu-pick__n">1042</span><span class="wbu-pick__t">Oak dining table<small>Priya N.</small></span><span class="wbu-pick__s">Waiting on fittings, due Wed 19 March</span><span class="wbu-pick__f">Promised Fri 28 March<br>Balance $1,600.00</span></button></li>
+            <li><button type="button" data-wbu-pick="1043" aria-pressed="false"><span class="wbu-pick__n">1043</span><span class="wbu-pick__t">Bookcase wall<small>Daniel K.</small></span><span class="wbu-pick__s">Finishing</span><span class="wbu-pick__f">Promised Fri 21 March<br>Balance $2,150.00</span></button></li>
+            <li><button type="button" data-wbu-pick="1044" aria-pressed="false"><span class="wbu-pick__n">1044</span><span class="wbu-pick__t">Two bench seats<small>Rosa M.</small></span><span class="wbu-pick__s">Ready to deliver</span><span class="wbu-pick__f">Promised Thu 20 March<br>Balance $660.00</span></button></li>
+          </ul>
+        </div>
+
+        <div class="wbu-erp__desks">
+          <section class="wbu-ord" data-wbu-order="1042" aria-label="Order 1042 at four desks">
+            <h3 class="wbu-ord__h">Order 1042, seen from four desks</h3>
+            <div class="wbu-ord__views">
+            <div class="wbu-desk"><h4>Sales</h4><dl>
+              <div><dt>Customer</dt><dd><mark class="wbu-same" data-fact="who">Priya N.</mark></dd></div>
+              <div><dt>Ordered</dt><dd><mark class="wbu-same" data-fact="item">Oak dining table</mark>, seats eight</dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$2,400.00</mark></dd></div>
+              <div><dt>Promised for</dt><dd><mark class="wbu-same" data-fact="date">Fri 28 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Stock</h4><dl>
+              <div><dt>For</dt><dd><mark class="wbu-same" data-fact="item">Oak dining table</mark></dd></div>
+              <div><dt>Oak boards</dt><dd>14 of 14 boards reserved</dd></div>
+              <div><dt>Table fittings</dt><dd><span class="wbu-flag">On order, due <mark class="wbu-same" data-fact="due">Wed 19 March</mark></span></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Projects</h4><dl>
+              <div><dt>Project</dt><dd><mark class="wbu-same" data-fact="item">Oak dining table</mark> for <mark class="wbu-same" data-fact="who">Priya N.</mark></dd></div>
+              <div><dt>Stage</dt><dd>Not started, waiting on fittings due <mark class="wbu-same" data-fact="due">Wed 19 March</mark></dd></div>
+              <div><dt>Team</dt><dd>Ali and Jo, from Thu 20 March</dd></div>
+              <div><dt>Deliver by</dt><dd><mark class="wbu-same" data-fact="date">Fri 28 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Finance</h4><dl>
+              <div><dt>Bill to</dt><dd><mark class="wbu-same" data-fact="who">Priya N.</mark></dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$2,400.00</mark></dd></div>
+              <div><dt>Deposit</dt><dd>$800.00 received</dd></div>
+              <div><dt>Balance</dt><dd>$1,600.00, invoiced on delivery, <mark class="wbu-same" data-fact="date">Fri 28 March</mark></dd></div>
+            </dl></div>
+            </div>
+          </section>
+
+          <section class="wbu-ord" data-wbu-order="1043" aria-label="Order 1043 at four desks">
+            <h3 class="wbu-ord__h">Order 1043, seen from four desks</h3>
+            <div class="wbu-ord__views">
+            <div class="wbu-desk"><h4>Sales</h4><dl>
+              <div><dt>Customer</dt><dd><mark class="wbu-same" data-fact="who">Daniel K.</mark></dd></div>
+              <div><dt>Ordered</dt><dd><mark class="wbu-same" data-fact="item">Bookcase wall</mark>, 3.2 metres wide</dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$3,150.00</mark></dd></div>
+              <div><dt>Promised for</dt><dd><mark class="wbu-same" data-fact="date">Fri 21 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Stock</h4><dl>
+              <div><dt>For</dt><dd><mark class="wbu-same" data-fact="item">Bookcase wall</mark></dd></div>
+              <div><dt>Birch ply</dt><dd>9 of 9 sheets used</dd></div>
+              <div><dt>Paint</dt><dd>4 litres reserved, nothing waiting</dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Projects</h4><dl>
+              <div><dt>Project</dt><dd><mark class="wbu-same" data-fact="item">Bookcase wall</mark> for <mark class="wbu-same" data-fact="who">Daniel K.</mark></dd></div>
+              <div><dt>Stage</dt><dd>Finishing</dd></div>
+              <div><dt>Team</dt><dd>Jo</dd></div>
+              <div><dt>Fitting visit</dt><dd><mark class="wbu-same" data-fact="date">Fri 21 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Finance</h4><dl>
+              <div><dt>Bill to</dt><dd><mark class="wbu-same" data-fact="who">Daniel K.</mark></dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$3,150.00</mark></dd></div>
+              <div><dt>Deposit</dt><dd>$1,000.00 received</dd></div>
+              <div><dt>Balance</dt><dd>$2,150.00, invoiced on delivery, <mark class="wbu-same" data-fact="date">Fri 21 March</mark></dd></div>
+            </dl></div>
+            </div>
+          </section>
+
+          <section class="wbu-ord" data-wbu-order="1044" aria-label="Order 1044 at four desks">
+            <h3 class="wbu-ord__h">Order 1044, seen from four desks</h3>
+            <div class="wbu-ord__views">
+            <div class="wbu-desk"><h4>Sales</h4><dl>
+              <div><dt>Customer</dt><dd><mark class="wbu-same" data-fact="who">Rosa M.</mark></dd></div>
+              <div><dt>Ordered</dt><dd><mark class="wbu-same" data-fact="item">Two bench seats</mark>, ash</dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$960.00</mark></dd></div>
+              <div><dt>Promised for</dt><dd><mark class="wbu-same" data-fact="date">Thu 20 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Stock</h4><dl>
+              <div><dt>For</dt><dd><mark class="wbu-same" data-fact="item">Two bench seats</mark></dd></div>
+              <div><dt>Ash boards</dt><dd>6 of 6 boards used</dd></div>
+              <div><dt>Waiting on</dt><dd>Nothing</dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Projects</h4><dl>
+              <div><dt>Project</dt><dd><mark class="wbu-same" data-fact="item">Two bench seats</mark> for <mark class="wbu-same" data-fact="who">Rosa M.</mark></dd></div>
+              <div><dt>Stage</dt><dd>Ready to deliver</dd></div>
+              <div><dt>Team</dt><dd>Ali</dd></div>
+              <div><dt>Delivery</dt><dd><mark class="wbu-same" data-fact="date">Thu 20 March</mark></dd></div>
+            </dl></div>
+            <div class="wbu-desk"><h4>Finance</h4><dl>
+              <div><dt>Bill to</dt><dd><mark class="wbu-same" data-fact="who">Rosa M.</mark></dd></div>
+              <div><dt>Agreed price</dt><dd><mark class="wbu-same" data-fact="price">$960.00</mark></dd></div>
+              <div><dt>Deposit</dt><dd>$300.00 received</dd></div>
+              <div><dt>Balance</dt><dd>$660.00, invoice drafted, sends on delivery, <mark class="wbu-same" data-fact="date">Thu 20 March</mark></dd></div>
+            </dl></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="wbu-ask">
+          <h3 class="wbu-h">Ask in plain words</h3>
+          <ul class="wbu-qs">
+            <li><button type="button" data-wbu-q="stock" aria-pressed="true">Which orders are waiting on stock?</button></li>
+            <li><button type="button" data-wbu-q="week" aria-pressed="false">What is promised this week?</button></li>
+            <li><button type="button" data-wbu-q="money" aria-pressed="false">How much is still to come in?</button></li>
+          </ul>
+          <div class="wbu-as">
+            <p class="wbu-as__by">Answered by AI from the three orders on this screen</p>
+            <p class="wbu-a" data-wbu-a="stock" data-wbu-marks="1042"><span class="wbu-a__q">Which orders are waiting on stock?</span> One: order 1042, the oak dining table. It is waiting on table fittings, due Wed 19 March.</p>
+            <p class="wbu-a" data-wbu-a="week" data-wbu-marks="1043 1044"><span class="wbu-a__q">What is promised this week?</span> Two orders. 1044, the two bench seats, is ready to deliver and promised for Thu 20 March. 1043, the bookcase wall, is in finishing and promised for Fri 21 March. Order 1042 is promised for Fri 28 March, next week.</p>
+            <p class="wbu-a" data-wbu-a="money" data-wbu-marks="1042 1043 1044"><span class="wbu-a__q">How much is still to come in?</span> $4,410.00 across three orders: $1,600.00 on 1042, $2,150.00 on 1043 and $660.00 on 1044. Each is the agreed price less the deposit received.</p>
+            <p class="wbu-as__pre">The three answers are prepared in advance for this example.</p>
+            <p class="vh" aria-live="polite" data-wbu-live></p>
+          </div>
+        </div>
+
+      </div>
+    </figure>
+
+    <div class="wbu-grow" data-wbu-grow data-stage="1">
+      <div class="wbu-grow__say">
+        <h3 class="t-h3">It does not have to arrive all at once.</h3>
+        <p>A system like this can begin with the part that matters most to you and grow one part at a time, each joined to the last. Tools that already serve you well can stay and be connected.</p>
+        <div class="wbu-grow__ctl" role="group" aria-label="How far the system has grown">
+          <button type="button" data-wbu-stage="1" aria-pressed="true">Start with one part</button>
+          <button type="button" data-wbu-stage="2" aria-pressed="false">Add what comes next</button>
+          <button type="button" data-wbu-stage="3" aria-pressed="false">The whole company</button>
+        </div>
+      </div>
+      <ul class="wbu-mods">
+        <li data-wbu-mod="1" class="is-in"><b>Sales and orders</b><span>What was asked for, agreed and promised</span><small>First</small></li>
+        <li data-wbu-mod="1" class="is-in"><b>Customers</b><span>The record every other part refers to</span><small>First</small></li>
+        <li data-wbu-mod="2"><b>Stock and purchasing</b><span>What you have, what is reserved, what to reorder</span><small>Next</small></li>
+        <li data-wbu-mod="2"><b>Projects or production</b><span>The work itself, from start to done</span><small>Next</small></li>
+        <li data-wbu-mod="3"><b>Finance</b><span>What is owed, paid and due</span><small>Later</small></li>
+        <li data-wbu-mod="3"><b>Scheduling and people</b><span>Who is doing what, and when</span><small>Later</small></li>
+        <li data-wbu-mod="3"><b>Documents and approvals</b><span>Sign-off that reaches the right person</span><small>Later</small></li>
+        <li data-wbu-mod="3"><b>Reporting</b><span>The state of the company, in plain words</span><small>Later</small></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wbp__notes wbu-notes">
+    <p><b>Adapt or build.</b> Sometimes the right answer is to set up and extend an established product. Sometimes it is to build. We explain the trade-off for your case before anything is decided.</p>
+    <p><b>Where AI sits.</b> The core is careful software and clear rules, because the figures have to be right. AI sits on top: answering questions in plain words from the records, and a person can always open the record behind an answer.</p>
+  </div>
+
+  <footer class="wbp__foot wbu-foot">
+    <a class="btn" href="../business-review/?topic=company">Book a business review</a>
+  </footer>
+</article>
+
+<span class="wb-anchor" id="build"></span>
+<article class="wbp" id="custom-software" data-wb-panel="software" aria-labelledby="custom-software-h">
+  <header class="wbp__head wbu-head">
+    <p class="lab">Custom software</p>
+    <h2 class="t-h1" id="custom-software-h">Software built around your own rules</h2>
+    <p class="t-lead">When nothing off the shelf fits, the tool is written around the business: its products, its people and the rules only it has.</p>
+  </header>
+
+  <div class="wbp__stage wbu-stage">
+    <figure class="wbu-plan" data-pl-plan="full">
+      <figcaption class="wbu-plan__cap"><span class="wbu-tag"><b>Illustration</b> An invented bakery</span><span><b>Try it:</b> change tomorrow's orders. The planner works the morning out from the bakery's own rules.</span></figcaption>
+      <div class="wbu-plan__grid">
+        <div class="wbu-plan__in wbu-plan__orders">
+          <div class="wbu-plan__top"><h3 class="wbu-h">Tomorrow's orders</h3><button class="wbu-reset" type="button" data-pl-reset disabled>Reset</button></div>
+          <div class="wbu-qtys">
+            <div class="wbu-qty">
+              <label for="wbu-sour"><i class="s" aria-hidden="true"></i>Sourdough loaves</label>
+              <span class="wbu-qty__c">
+                <button type="button" data-pl-step="-1" data-pl-for="sour" aria-label="Fewer sourdough loaves">&minus;</button>
+                <input id="wbu-sour" type="number" inputmode="numeric" min="0" max="144" step="6" value="36" autocomplete="off" data-pl-qty="sour">
+                <button type="button" data-pl-step="1" data-pl-for="sour" aria-label="More sourdough loaves">+</button>
+              </span>
+            </div>
+            <div class="wbu-qty">
+              <label for="wbu-rolls"><i class="r" aria-hidden="true"></i>Seeded rolls</label>
+              <span class="wbu-qty__c">
+                <button type="button" data-pl-step="-1" data-pl-for="rolls" aria-label="Fewer seeded rolls">&minus;</button>
+                <input id="wbu-rolls" type="number" inputmode="numeric" min="0" max="360" step="12" value="96" autocomplete="off" data-pl-qty="rolls">
+                <button type="button" data-pl-step="1" data-pl-for="rolls" aria-label="More seeded rolls">+</button>
+              </span>
+            </div>
+            <div class="wbu-qty">
+              <label for="wbu-gf"><i class="g" aria-hidden="true"></i>Gluten-free loaves</label>
+              <span class="wbu-qty__c">
+                <button type="button" data-pl-step="-1" data-pl-for="gf" aria-label="Fewer gluten-free loaves">&minus;</button>
+                <input id="wbu-gf" type="number" inputmode="numeric" min="0" max="56" step="2" value="8" autocomplete="off" data-pl-qty="gf">
+                <button type="button" data-pl-step="1" data-pl-for="gf" aria-label="More gluten-free loaves">+</button>
+              </span>
+            </div>
+          </div>
+          <p class="wbu-note" data-pl-note hidden></p>
+          <p class="wbu-now" data-pl-slot="now">Mix by <b data-v="mixBy">11:45</b> today. Oven <b data-v="start">05:00</b> to <b data-v="end">06:55</b>. Order <span data-v="now-buy-blend">1 kg</span> gluten-free blend.</p>
+          <p class="wbu-nojs">With scripts off, this shows the plan for the orders above and cannot recalculate.</p>
+        </div>
+
+        <div class="wbu-plan__out" data-pl-out>
+          <section class="wbu-o" data-pl-today data-why="r1">
+            <h3 class="wbu-h">Start today</h3>
+            <div data-pl-slot="today"><p class="wbu-big">Mix sourdough for <b data-v="sour">36 loaves</b> by <b data-v="mixBy">11:45</b>.</p><p class="wbu-sub">It rests for 18 hours and goes into the oven at <span data-v="firstSour">05:45</span> tomorrow.</p></div>
+          </section>
+          <section class="wbu-o" data-pl-oven data-why="">
+            <h3 class="wbu-h">The oven tomorrow</h3>
+            <div data-pl-slot="oven"><p class="wbu-big">First bake in at <b data-v="start">05:00</b>, last out at <b data-v="end">06:55</b>.</p><p class="wbu-sub"><span data-v="bakes">3 bakes, 8 trays in all</span>. The shop opens at 07:30.</p></div>
+            <div class="wbu-line" aria-hidden="true">
+              <span data-pl-slot="from">05:00</span>
+              <span class="wbu-line__bar" data-pl-slot="bar"><i class="g" style="left:0.00%;width:33.33%"></i><i class="s" style="left:37.50%;width:37.50%"></i><i class="r" style="left:79.17%;width:16.67%"></i></span>
+              <span data-pl-slot="to">07:00</span>
+            </div>
+            <ol class="wbu-bakes" data-pl-slot="bakes"><li data-why="r2 r3"><span class="wbu-bake__t">05:00 to 05:40</span><span class="wbu-trays" aria-hidden="true"><i class="g"></i><i></i><i></i><i></i><i></i><i></i></span><span class="wbu-bake__l">1 tray of gluten-free, alone</span></li><li data-why="r3"><span class="wbu-bake__t">05:45 to 06:30</span><span class="wbu-trays" aria-hidden="true"><i class="s"></i><i class="s"></i><i class="s"></i><i class="r"></i><i class="r"></i><i class="r"></i></span><span class="wbu-bake__l">3 trays of sourdough, 3 trays of rolls</span></li><li data-why="r3"><span class="wbu-bake__t">06:35 to 06:55</span><span class="wbu-trays" aria-hidden="true"><i class="r"></i><i></i><i></i><i></i><i></i><i></i></span><span class="wbu-bake__l">1 tray of rolls</span></li></ol>
+          </section>
+          <section class="wbu-o">
+            <h3 class="wbu-h">To order</h3>
+            <ul class="wbu-order" data-pl-slot="order"><li><span>Bread flour</span><span class="wbu-order__n">needs 23.8 kg, 25 kg in store</span><b data-v="buy-flour">Enough</b></li><li class="is-buy" data-why="r5"><span>Gluten-free blend</span><span class="wbu-order__n">needs 3.2 kg, 3 kg in store</span><b data-v="buy-blend">Order 1 kg</b></li><li><span>Seeds</span><span class="wbu-order__n">needs 1 kg, 1.5 kg in store</span><b data-v="buy-seeds">Enough</b></li></ul>
+          </section>
+        </div>
+
+        <div class="wbu-plan__in wbu-plan__rules">
+          <h3 class="wbu-h">The bakery's own rules</h3>
+          <ol class="wbu-rules">
+            <li data-rule="r1" tabindex="0" class="is-on">Sourdough rests for 18 hours, so tomorrow's loaves are mixed today.</li>
+            <li data-rule="r2" tabindex="0" class="is-on">Gluten-free bakes first and alone, before any wheat flour is in the oven.</li>
+            <li data-rule="r3" tabindex="0" class="is-on">The oven takes six trays at a time.</li>
+            <li data-rule="r4" tabindex="0" class="">Everything is out by 07:00, ready for opening at 07:30.</li>
+            <li data-rule="r5" tabindex="0" class="is-on">Flour is ordered only when tomorrow needs more than is in the store.</li>
+          </ol>
+          <p class="wbu-rules__k" aria-hidden="true"><i></i> lit when a rule is the reason for something in the plan</p>
+        </div>
+      </div>
+      <p class="vh" aria-live="polite" data-pl-live></p>
+    </figure>
+  </div>
+
+  <div class="wbp__notes wbu-notes">
+    <p><b>It can start small.</b> A first version that does one job well, used on real work, then extended as you learn what you need from it.</p>
+    <p><b>Where AI could sit.</b> Reading orders that arrive as emails or voice notes and turning them into the numbers above. The planning rules themselves are ordinary, dependable software, because they have to be right every time.</p>
+  </div>
+
+  <footer class="wbp__foot wbu-foot">
+    <a class="btn" href="../business-review/?topic=software">Book a business review</a>
+  </footer>
+</article>
+
+<article class="wbp wai" id="ai" data-wb-panel="ai" aria-labelledby="ai-h">
+  <header class="wbp__head">
+    <p class="lab">AI applications and features</p>
+    <h2 class="t-h1" id="ai-h">AI does the reading, drafting and sorting. A person makes the call.</h2>
+    <p class="t-lead">We design and build AI into the tools you already use, or as a product of its own. It works from your own information, produces something specific, and a named person checks it before anything goes out.</p>
+  </header>
+
+  <div class="wbp__stage">
+    <section class="wai-can" aria-labelledby="wai-can-h">
+      <h3 class="wai-can__h" id="wai-can-h">AI work we can build</h3>
+      <ul class="wai-can__list">
+        <li><b>Reading documents into your system</b><span>Invoices, forms, delivery notes.</span><em>Shown below</em></li>
+        <li><b>Drafting replies</b><span>From your own price list and calendar.</span><em>Shown below</em></li>
+        <li><b>Summing up the week</b><span>Written from your own records.</span><em>Shown below</em></li>
+        <li><b>Sorting incoming requests</b><span>Each one to the right person.</span></li>
+        <li><b>Answering staff questions</b><span>From your own records, with the source shown.</span></li>
+        <li><b>A customer-facing assistant</b><span>One that hands over to a person.</span></li>
+      </ul>
+    </section>
+<div class="bench" data-bench>
+  <p class="ill-tag bench-ill"><b>Illustration</b> <span>Prepared example. No AI runs on this page.</span></p>
+
+  <div class="bench__obj">
+    <div class="bench__tabs" role="tablist" aria-label="Three kinds of AI work, shown as examples">
+      <button type="button" role="tab" id="bench-t-read" aria-controls="bench-p-read" aria-selected="true" data-bench-tab="read"><b>Read</b><span> a document</span></button>
+      <button type="button" role="tab" id="bench-t-draft" aria-controls="bench-p-draft" aria-selected="false" tabindex="-1" data-bench-tab="draft"><b>Draft</b><span> a reply</span></button>
+      <button type="button" role="tab" id="bench-t-sum" aria-controls="bench-p-sum" aria-selected="false" tabindex="-1" data-bench-tab="sum"><b>Sum up</b><span> the week</span></button>
+    </div>
+
+    <!-- 1. Read a document: the invoice is checked field by field against the order, every time anything changes -->
+    <section class="bench-task" id="bench-p-read" role="tabpanel" aria-labelledby="bench-t-read" data-bench-task="read">
+      <h3 class="bench-task__h">Read a document</h3>
+      <div class="bench-in">
+        <p class="bench-part"><b>It uses</b><span>The supplier's invoice as it arrived, and your own purchase order.</span></p>
+        <div class="bench-doc">
+          <p class="bench-doc__co"><span data-src="supplier">Alder and Finch Paper</span></p>
+          <p class="bench-doc__meta"><span data-src="number">Invoice 30418</span><span data-src="date">3 March</span></p>
+          <table class="bench-doc__t">
+            <caption class="vh">The supplier's invoice as it arrived, in dollars</caption>
+            <tbody>
+              <tr data-src="qty unit line"><th scope="row">A4 silk 150 gsm, 20 reams at $9.20</th><td>$184.00</td></tr>
+              <tr data-src="delivery"><th scope="row">Delivery</th><td>$12.00</td></tr>
+              <tr class="bench-doc__sum" data-src="total"><th scope="row">Total due</th><td>$196.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <table class="bench-rec bench-po">
+          <caption>Your purchase order 2291</caption>
+          <tbody>
+            <tr data-po="supplier"><th scope="row">Supplier</th><td>Alder and Finch Paper</td></tr>
+            <tr data-po="qty"><th scope="row">A4 silk 150 gsm</th><td>20 reams</td></tr>
+            <tr data-po="unit"><th scope="row">Price a ream</th><td>$9.20</td></tr>
+            <tr data-po="delivery"><th scope="row">Delivery</th><td>$12.00</td></tr>
+            <tr data-po="total"><th scope="row">Order total</th><td>$196.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="bench-field" aria-hidden="true"><canvas class="art" data-bench-art></canvas></div>
+      <div class="bench-out">
+        <p class="bench-part"><b>It produces</b><span>The details in your system's form, each one checked against the order.</span></p>
+        <p class="bench-try" data-bench-try><b>Try it</b> Change the quantity to 2 and watch the check.</p>
+        <p class="bench-check" data-bench-line data-bench-check>Checked against order 2291: everything matches.</p>
+        <div class="bench-form" data-bench-line>
+          <div class="bench-f" data-f="supplier" data-from="supplier"><label for="bench-f-supplier">Supplier</label><input id="bench-f-supplier" type="text" value="Alder and Finch Paper" autocomplete="off" aria-describedby="bench-m-supplier" readonly><p class="bench-f__msg" id="bench-m-supplier">Matches the order.</p></div>
+          <div class="bench-f bench-f--h" data-f="number" data-from="number"><label for="bench-f-number">Invoice number</label><input id="bench-f-number" type="text" value="30418" autocomplete="off" aria-describedby="bench-m-number" readonly><p class="bench-f__msg is-note" id="bench-m-number">Read from the invoice.</p></div>
+          <div class="bench-f bench-f--h" data-f="date" data-from="date"><label for="bench-f-date">Invoice date</label><input id="bench-f-date" type="text" value="3 March" autocomplete="off" aria-describedby="bench-m-date" readonly><p class="bench-f__msg is-note" id="bench-m-date">Read from the invoice.</p></div>
+          <div class="bench-f bench-f--h" data-f="qty" data-from="qty"><label for="bench-f-qty">Quantity, in reams</label><input id="bench-f-qty" type="text" inputmode="numeric" value="20" autocomplete="off" aria-describedby="bench-m-qty" readonly><p class="bench-f__msg" id="bench-m-qty">Matches the order: 20 reams.</p></div>
+          <div class="bench-f bench-f--h" data-f="unit" data-from="unit"><label for="bench-f-unit">Price a ream, in dollars</label><input id="bench-f-unit" type="text" inputmode="decimal" value="9.20" autocomplete="off" aria-describedby="bench-m-unit" readonly><p class="bench-f__msg" id="bench-m-unit">Matches the order: $9.20 a ream.</p></div>
+          <div class="bench-f bench-f--h" data-f="line" data-from="line"><label for="bench-f-line">Paper, in dollars</label><input id="bench-f-line" type="text" inputmode="decimal" value="184.00" autocomplete="off" aria-describedby="bench-m-line" readonly><p class="bench-f__msg" id="bench-m-line">20 reams at $9.20 is $184.00.</p></div>
+          <div class="bench-f bench-f--h" data-f="delivery" data-from="delivery"><label for="bench-f-delivery">Delivery, in dollars</label><input id="bench-f-delivery" type="text" inputmode="decimal" value="12.00" autocomplete="off" aria-describedby="bench-m-delivery" readonly><p class="bench-f__msg" id="bench-m-delivery">Matches the order: $12.00.</p></div>
+          <div class="bench-f bench-f--big" data-f="total" data-from="total"><label for="bench-f-total">Total due, in dollars</label><input id="bench-f-total" type="text" inputmode="decimal" value="196.00" autocomplete="off" aria-describedby="bench-m-total" readonly><p class="bench-f__msg" id="bench-m-total">Adds up, and matches the order total of $196.00.</p></div>
+        </div>
+      </div>
+      <div class="bench-sam">
+        <p class="bench-part bench-part--sam"><b>A person</b><span>Sam corrects anything misread, then files it.</span></p>
+        <p class="bench-sam__s"><b>Sam decides.</b> <span data-bench-state>Nothing is filed until Sam confirms it.</span></p>
+        <div class="bench-sam__a" data-bench-actions data-quiet hidden>
+          <button type="button" class="btn btn--sm" data-bench-act="file">Confirm and file</button>
+          <button type="button" class="btn btn--sm btn--line" data-bench-act="note" hidden>File with a note for review</button>
+          <button type="button" class="bench-again" data-bench-reset>Reset the example</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Draft a reply: every figure in the draft is on the price list or the calendar shown beside it -->
+    <section class="bench-task" id="bench-p-draft" role="tabpanel" aria-labelledby="bench-t-draft" data-bench-task="draft">
+      <h3 class="bench-task__h">Draft a reply</h3>
+      <div class="bench-in">
+        <p class="bench-part"><b>It uses</b><span>The customer's message, your price list and your production calendar.</span></p>
+        <article class="bench-msg">
+          <p class="bench-msg__from"><b>Priya N.</b><span>Tuesday 08:14</span></p>
+          <p>Hello, we need 500 folded A5 brochures for an event on the 20th. Can you do it in time, and what would it cost?</p>
+        </article>
+        <table class="bench-rec">
+          <caption>Your price list</caption>
+          <tbody>
+            <tr><th scope="row">Folded A5 brochures, 500</th><td>$285.00</td></tr>
+            <tr><th scope="row">Delivery to one address</th><td>Included</td></tr>
+            <tr><th scope="row">Printed proof before the run</th><td>$18.00</td></tr>
+          </tbody>
+        </table>
+        <table class="bench-rec">
+          <caption>Your production calendar</caption>
+          <tbody>
+            <tr><th scope="row">Artwork needed by</th><td>the 14th</td></tr>
+            <tr><th scope="row">Delivered by</th><td>the 19th</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="bench-field" aria-hidden="true"><canvas class="art" data-bench-art></canvas></div>
+      <div class="bench-out">
+        <p class="bench-part"><b>It produces</b><span><label for="bench-reply">A reply, ready for Sam to edit.</label></span></p>
+        <p class="bench-try" data-bench-try><b>Try it</b> Change the price in the reply, then send it.</p>
+        <textarea class="bench-reply" id="bench-reply" rows="14" spellcheck="false" aria-describedby="bench-src" data-bench-reply readonly>Hi Priya, thank you for asking.
+
+Yes, we can print 500 folded A5 brochures and deliver them by the 19th, in time for your event on the 20th, as long as we have your artwork by the 14th.
+
+On our current price list that quantity is $285.00, with delivery to one address included.
+
+A printed proof before the full run is $18.00. Would you like one?
+
+Sam</textarea>
+        <p class="bench-check" id="bench-src" data-bench-line data-bench-check>Every figure in the reply is on the price list or the calendar.</p>
+      </div>
+      <div class="bench-sam">
+        <p class="bench-part bench-part--sam"><b>A person</b><span>Sam reads it, changes what he likes and sends it.</span></p>
+        <p class="bench-sam__s"><b>Sam decides.</b> <span data-bench-state>Nothing goes out until Sam sends it.</span></p>
+        <div class="bench-sam__a" data-bench-actions data-quiet hidden>
+          <button type="button" class="btn btn--sm" data-bench-act="send">Send as Sam</button>
+          <button type="button" class="bench-again" data-bench-reset>Reset the example</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Sum up the week: each sentence is written from the rows shown, and points at them -->
+    <section class="bench-task" id="bench-p-sum" role="tabpanel" aria-labelledby="bench-t-sum" data-bench-task="sum">
+      <h3 class="bench-task__h">Sum up the week</h3>
+      <div class="bench-in">
+        <p class="bench-part"><b>It uses</b><span>This week's enquiries, jobs and invoices from your own records.</span></p>
+        <table class="bench-rec bench-rec--days" data-row="enq">
+          <caption>Enquiries this week <span class="bench-ref" aria-hidden="true">1</span></caption>
+          <thead><tr><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Week</th></tr></thead>
+          <tbody><tr><td>2</td><td>4</td><td>1</td><td>1</td><td>1</td><td>9</td></tr></tbody>
+        </table>
+        <table class="bench-rec bench-rec--rows">
+          <caption>Jobs finished this week</caption>
+          <thead><tr><th scope="col">Job</th><th scope="col">Customer</th><th scope="col">Invoice</th><th scope="col">Amount</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1038</th><td>Dana W.</td><td>INV 0611</td><td>$320.00</td></tr>
+            <tr><th scope="row">1039</th><td>Marco T.</td><td>INV 0612</td><td>$145.00</td></tr>
+            <tr><th scope="row">1040</th><td>Lena F.</td><td>INV 0613</td><td>$560.00</td></tr>
+            <tr><th scope="row">1041</th><td>Omar S.</td><td>INV 0614</td><td>$210.00</td></tr>
+            <tr class="is-flag" data-row="job1042"><th scope="row">1042 <span class="bench-ref" aria-hidden="true">2</span></th><td>Priya N.</td><td data-bench-inv>Not invoiced yet</td><td>$285.00</td></tr>
+          </tbody>
+        </table>
+        <table class="bench-rec bench-rec--rows">
+          <caption>Unpaid invoices. Your terms: payment within 30 days</caption>
+          <thead><tr><th scope="col">Invoice</th><th scope="col">Customer</th><th scope="col">Sent</th><th scope="col">Amount</th></tr></thead>
+          <tbody>
+            <tr class="is-flag" data-row="inv0571"><th scope="row">INV 0571 <span class="bench-ref" aria-hidden="true">3</span></th><td>Ruth A.</td><td><span>41 days ago</span> <em data-bench-chase hidden></em></td><td>$640.00</td></tr>
+            <tr class="is-flag" data-row="inv0580"><th scope="row">INV 0580 <span class="bench-ref" aria-hidden="true">3</span></th><td>Theo B.</td><td><span>34 days ago</span> <em data-bench-chase hidden></em></td><td>$600.00</td></tr>
+            <tr><th scope="row">INV 0611</th><td>Dana W.</td><td>4 days ago</td><td>$320.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="bench-field" aria-hidden="true"><canvas class="art" data-bench-art></canvas></div>
+      <div class="bench-out">
+        <p class="bench-part"><b>It produces</b><span>Three plain sentences. Each number shows the rows it was written from.</span></p>
+        <p class="bench-try" data-bench-try><b>Try it</b> Raise the missing invoice and the summary rewrites itself.</p>
+        <ol class="bench-sum">
+          <li data-bench-line data-rows="enq"><span data-bench-s="1">Nine enquiries came in this week. Tuesday had the most, with four.</span></li>
+          <li class="bench-sum__flag" data-bench-line data-rows="job1042"><span data-bench-s="2"><b>Needs a decision.</b> Four of the five jobs finished this week have an invoice. Job 1042 for Priya N., $285.00, does not.</span></li>
+          <li class="bench-sum__flag" data-bench-line data-rows="inv0571 inv0580"><span data-bench-s="3"><b>Needs a decision.</b> Two invoices are past your 30 day terms: INV 0571, sent 41 days ago, $640.00, and INV 0580, sent 34 days ago, $600.00. Together that is $1,240.00 unpaid.</span></li>
+        </ol>
+      </div>
+      <div class="bench-sam">
+        <p class="bench-part bench-part--sam"><b>A person</b><span>Sam, the owner. AI only points things out.</span></p>
+        <p class="bench-sam__s"><b>Sam decides.</b> <span data-bench-state>AI points out two things. What happens next is Sam's choice.</span></p>
+        <div class="bench-sam__a" data-bench-actions data-quiet hidden>
+          <button type="button" class="btn btn--sm" data-bench-act="raise">Raise invoice for job 1042</button>
+          <button type="button" class="btn btn--sm btn--line" data-bench-act="remind">Send reminders</button>
+          <button type="button" class="btn btn--sm btn--line" data-bench-act="call">Call them first</button>
+          <button type="button" class="bench-again" data-bench-reset>Reset the example</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <p class="vh" aria-live="polite" data-bench-live></p>
+</div>
+
+  </div>
+
+  <div class="wbp__notes">
+    <div><h3>Inside what you already use</h3><p>An AI feature can sit in your website, your customer system or a tool we build for you. It can also be a product of its own.</p></div>
+    <div><h3>You choose what waits for a person</h3><p>We agree with you which steps AI may finish alone and which stop for a named person to check.</p></div>
+    <div><h3>Where AI is not the answer</h3><p>The design of your site, the rules of your business and the decisions that matter stay with people and ordinary, dependable software.</p></div>
+  </div>
+
+  <footer class="wbp__foot">
+    <a class="btn" href="../business-review/?topic=ai">Book a business review</a>
+  </footer>
+</article>
+
+    </div>
+  </div>
+</section>
+
+<section class="wb-end on-ultra" aria-labelledby="wb-end-h" data-wb-end>
+  <div class="wb-end__art" aria-hidden="true"><canvas class="art" data-wb-end-art></canvas></div>
+  <div class="wrap wb-end__in">
+    <p class="lab" data-scramble>Something else</p>
+    <h2 class="t-display" id="wb-end-h" data-split>Not here? Describe it<span class="stop" aria-hidden="true" data-nosplit></span><span class="vh">.</span></h2>
+    <p class="t-lead wb-end__p">These seven are examples, not a menu and not fixed packages. If it would help your business win customers or run better, it is worth a first conversation.</p>
+    <div class="btn-row">
+      <a class="btn" href="../business-review/">Book a business review</a>
+      <a class="tl" href="../how-it-works/">Next: how it works</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot on-dark">
+  <div class="wrap foot__in">
+    <a class="foot__logo" href="../" aria-label="EKARI.AI, home"><svg class="logo logo--primary" viewBox="0 0 7115.85 710" role="img" aria-label="EKARI.AI" focusable="false"><path fill="currentColor" d="M0 0h710v163.85h-710zM0 546.15h710v163.85h-710zM1864 710L1420 710L1420 0L1856 0L1856 99L1525 99L1525 306L1844 306L1844 402L1525 402L1525 611L1864 611M2313 710L2208 710L2208 0L2313 0L2313 334L2579 0L2706 0L2453 312L2714 710L2591 710L2386 393L2313 484M3105 710L2996 710L3204 0L3340 0L3548 710L3439 710L3388 525L3156 525L3105 710M3183 428L3361 428L3272 109M3964 710L3859 710L3859 0L4080 0Q4193 0 4257.50 57Q4322 114 4322 212Q4322 263 4299.50 302Q4277 341 4241 363Q4222 374 4202 381Q4244 389 4270 409Q4306 440 4312 508L4330 710L4225 710L4209 528Q4206 493 4194 472Q4182 451 4157 442Q4132 433 4088 433L3964 433L3964 710M3964 99L3964 335L4078 335Q4144 335 4179 304Q4214 273 4214 217Q4214 160 4179 129.50Q4144 99 4078 99M5134 710L4690 710L4690 611L4860 611L4860 99L4690 99L4690 0L5134 0L5134 99L4964 99L4964 611L5134 611M5906.85 710L5797.85 710L6005.85 0L6141.85 0L6349.85 710L6240.85 710L6189.85 525L5957.85 525L5906.85 710M5984.85 428L6162.85 428L6073.85 109M7115.85 710L6671.85 710L6671.85 611L6841.85 611L6841.85 99L6671.85 99L6671.85 0L7115.85 0L7115.85 99L6945.85 99L6945.85 611L7115.85 611"/><path fill="var(--sg,currentColor)" d="M0 273.08h163.85v163.85h-163.85zM5384 546.15h163.85v163.85h-163.85z"/></svg></a>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="../what-we-build/">What we build</a>
+      <a href="../how-it-works/">How it works</a>
+      <a href="../about/">About</a>
+      <a href="../business-review/">Book a business review</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+    <p class="foot__c">&copy; 2026 EKARI.AI</p>
+  </div>
+  <div class="foot__sea" data-foot-sea>
+    <canvas class="art" data-art="horizon" data-px="5" data-fg="#6B78FF" data-bg="#0B0C10" data-pointer data-o='{"hz":0.04,"sr":0.3,"fps":18}' aria-hidden="true"></canvas>
+  </div>
+</footer>
+
+<script src="../js/art.js" defer></script>
+<script src="../js/world.js" defer></script>
+<script src="../js/sound.js" defer></script>
+<script src="../js/site.js" defer></script>
+<script src="../js/what-we-build.js" defer></script>
+<script src="../js/wb-win.js" defer></script>
+<script src="../js/wb-sites.js" defer></script>
+<script src="../js/wb-run.js" defer></script>
+<script src="../js/planner.js" defer></script>
+<script src="../js/wb-build.js" defer></script>
+<script src="../js/ai-bench.js" defer></script>
+</body>
+</html>
